@@ -162,7 +162,7 @@ export const services = [
       {
         tier: "standard" as const,
         name: "Brand Foundation",
-        price: "R4,000 – R7,000",
+        price: "R4,500",
         includes: ["Logo + colors + typography"],
       },
       {

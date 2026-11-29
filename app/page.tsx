@@ -7,6 +7,7 @@ import {
 import AnimateIn from "@/components/AnimateIn";
 import InquiryForm from "@/components/InquiryForm";
 import Showcase from "@/components/Showcase";
+import PracticePackages from "@/components/PracticePackages";
 import JsonLd from "@/components/JsonLd";
 import { ServiceIcon, DomainIcon } from "@/components/ServiceIcon";
 import { serviceDetails } from "@/data/serviceDetails";
@@ -219,8 +220,20 @@ export default function HomePage() {
       </section>
 
       {/* ── Process ──────────────────────────────────────── */}
+      {/* Practice packages */}
+      <section className="py-20 md:py-28" id="packages">
+        <div className="container max-w-6xl px-4">
+          <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
+            <span className="section-label">Monthly packages</span>
+            <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">One monthly package. Everything handled.</h2>
+            <p className="mt-4 text-lg text-muted-foreground">Website care, social media, ads, articles and reviews in one simple monthly fee.</p>
+          </AnimateIn>
+          <PracticePackages />
+        </div>
+      </section>
+
       {/* Client work */}
-      <section className="py-20 md:py-28" id="our-work">
+      <section className="section-tint py-20 md:py-28" id="our-work">
         <div className="container max-w-6xl px-4">
           <AnimateIn className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <div className="max-w-2xl">

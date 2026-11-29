@@ -189,7 +189,7 @@ export const serviceDetails: ServiceDetail[] = [
     ],
     tiers: [
       { tier: "basic", name: "Logo Only", price: "R1,500 – R3,000", includes: ["Logo design"] },
-      { tier: "standard", name: "Brand Foundation", price: "R4,000 – R7,000", includes: ["Logo + colors + typography"] },
+      { tier: "standard", name: "Brand Foundation", price: "R4,500", includes: ["Logo + colors + typography"] },
       { tier: "premium", name: "Full Brand Identity", price: "R8,000 – R12,000", includes: ["Full brand identity", "Brand guidelines", "Templates"] },
     ],
   },

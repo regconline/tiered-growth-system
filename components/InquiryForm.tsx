@@ -13,6 +13,9 @@ const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "";
 const MESSAGE_MAX = 1500;
 
 export const SERVICE_OPTIONS = [
+  "Practice Essentials package",
+  "Practice Growth package",
+  "Practice Premium package",
   "Website Services",
   "Social Media Management",
   "Content Marketing",
@@ -79,6 +82,13 @@ export default function InquiryForm({
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
   const [fallback, setFallback] = useState(false);
+
+  // /contact/?service=<option> (from the practice package cards) pre-selects that option.
+  useEffect(() => {
+    if (variant !== "contact") return;
+    const wanted = new URLSearchParams(window.location.search).get("service");
+    if (wanted && SERVICE_OPTIONS.includes(wanted)) setForm((f) => ({ ...f, service: wanted }));
+  }, [variant]);
 
   // Clicking "Enquire about <package>" on a pricing card pre-selects that package.
   useEffect(() => {
