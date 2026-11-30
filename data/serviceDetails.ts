@@ -11,6 +11,8 @@ export interface ServiceDetail {
     tier: "basic" | "standard" | "premium";
     name: string;
     price: string;
+    /** small line under the price, e.g. how the total is made up */
+    priceNote?: string;
     includes: string[];
     result?: string;
   }[];
@@ -32,14 +34,14 @@ export const serviceDetails: ServiceDetail[] = [
       "WhatsApp click-to-chat integration",
       "Online booking systems",
       "Speed optimization (under 3s load time)",
-      "Local SEO structure built-in",
-      "Analytics & conversion tracking",
+      "Search-friendly structure built in",
+      "WhatsApp chat widget",
       "Landing pages per service",
     ],
     process: [
       { step: "Discovery", description: "We learn about your practice, patients, and goals." },
       { step: "Design", description: "Custom wireframes and visual design tailored to healthcare." },
-      { step: "Development", description: "Mobile-first build with SEO and speed optimization." },
+      { step: "Development", description: "Mobile-first build, optimised for speed and search." },
       { step: "Launch & Support", description: "Go live with ongoing support and updates." },
     ],
     tiers: [
@@ -47,21 +49,21 @@ export const serviceDetails: ServiceDetail[] = [
         tier: "basic",
         name: "Starter Website",
         price: "R6,500 – R9,500",
-        includes: ["3–5 pages (Home, About, Services, Contact)", "Mobile-friendly design", "WhatsApp click-to-chat", "Contact form + Google Maps", "Basic SEO setup"],
+        includes: ["3–5 pages (Home, About, Services, Contact)", "Mobile-friendly design", "WhatsApp click-to-chat", "Contact form + Google Maps", "Search-friendly page structure"],
         result: "Online presence + basic patient inquiries",
       },
       {
         tier: "standard",
         name: "Growth Website",
         price: "R12,000 – R20,000",
-        includes: ["5–8 pages", "Online booking system (request-based)", "Service-specific sections", "Testimonials + FAQ", "Speed optimization", "Local SEO structure (rank on Google)"],
+        includes: ["5–8 pages", "Online booking system (request-based)", "Service-specific sections", "Testimonials + FAQ", "Speed optimization", "Location-focused pages for your area"],
         result: "Consistent patient leads",
       },
       {
         tier: "premium",
         name: "Patient Engine Website",
         price: "R25,000 – R45,000+",
-        includes: ["8–15 pages", "Advanced booking system", "Landing pages per service", "WhatsApp automation integration", "Conversion optimization (CTAs, funnels)", "Analytics tracking setup"],
+        includes: ["8–15 pages", "Advanced booking system", "Landing pages per service", "WhatsApp chat widget", "Clear calls-to-action on every page", "Blog section set up"],
         result: "Automated patient acquisition system",
       },
     ],
@@ -83,7 +85,8 @@ export const serviceDetails: ServiceDetail[] = [
       "TikTok content strategy",
       "Engagement & comment management",
       "Brand voice development",
-      "Monthly analytics reports",
+      "Paid social ads (ad budget included)",
+      "Monthly performance summary",
     ],
     process: [
       { step: "Brand Audit", description: "Evaluate your current social presence and audience." },
@@ -92,9 +95,9 @@ export const serviceDetails: ServiceDetail[] = [
       { step: "Engage & Report", description: "Manage community interactions and track growth." },
     ],
     tiers: [
-      { tier: "basic", name: "Presence", price: "R3,000 – R5,000/mo", includes: ["8 posts/month", "Basic designs (posters)", "Posting & scheduling", "Facebook + Instagram"], result: "Active online presence" },
-      { tier: "standard", name: "Engagement", price: "R6,000 – R10,000/mo", includes: ["12–16 posts/month", "Mix of posters + carousels", "Content calendar", "Basic engagement (replying to comments)"], result: "Audience growth + trust" },
-      { tier: "premium", name: "Authority & Growth", price: "R12,000 – R20,000/mo", includes: ["20+ posts/month", "Video content (Reels)", "Full content strategy", "Community management", "TikTok included"], result: "Strong brand + patient trust" },
+      { tier: "basic", name: "Presence", price: "R4,500 – R7,500/mo", priceNote: "R3,000 – R5,000 management + 50% ad budget (R1,500 – R2,500)", includes: ["Paid ads on Facebook & Instagram", "8 posts/month", "Basic designs (posters)", "Posting & scheduling", "Facebook + Instagram"], result: "Active online presence" },
+      { tier: "standard", name: "Engagement", price: "R9,000 – R15,000/mo", priceNote: "R6,000 – R10,000 management + 50% ad budget (R3,000 – R5,000)", includes: ["Paid ads on Facebook & Instagram", "12–16 posts/month", "Mix of posters + carousels", "Content calendar", "Basic engagement (replying to comments)"], result: "Audience growth + trust" },
+      { tier: "premium", name: "Authority & Growth", price: "R18,000 – R30,000/mo", priceNote: "R12,000 – R20,000 management + 50% ad budget (R6,000 – R10,000)", includes: ["Paid ads on Facebook & Instagram", "20+ posts/month", "Video content (Reels)", "Full content strategy", "Community management", "TikTok included"], result: "Strong brand + patient trust" },
     ],
   },
   {
@@ -103,29 +106,29 @@ export const serviceDetails: ServiceDetail[] = [
     title: "Content Marketing",
     tagline: "Educate patients and establish your expertise.",
     description:
-      "Content marketing builds authority and trust by providing valuable health information to your patients. We create SEO-optimized blog posts, articles, and educational content that positions your practice as a trusted healthcare authority while driving organic traffic to your website.",
+      "Content marketing builds authority and trust by providing valuable health information to your patients. We create search-friendly blog posts, articles, and educational content that positions your practice as a trusted healthcare authority while driving organic traffic to your website.",
     whyItMatters:
       "Healthcare content marketing generates 3x more leads than traditional marketing at 62% lower cost. Patients trust providers who educate them.",
     features: [
-      "SEO-optimized blog writing",
+      "Search-friendly blog writing",
       "Medical topic research",
       "Content funnel strategy",
       "Patient education articles",
       "Keyword-targeted content",
-      "Internal linking for SEO",
+      "Internal linking between articles",
       "Content calendar management",
       "Performance tracking",
     ],
     process: [
       { step: "Research", description: "Identify topics patients search for in your specialty." },
-      { step: "Create", description: "Write engaging, medically-accurate, SEO-optimized content." },
+      { step: "Create", description: "Write engaging, medically-accurate, search-friendly content." },
       { step: "Publish", description: "Format, optimize, and publish on your website." },
       { step: "Measure", description: "Track rankings, traffic, and conversions from content." },
     ],
     tiers: [
-      { tier: "basic", name: "Content Starter", price: "R2,000 – R3,500/mo", includes: ["2 blog posts/month", "Basic SEO optimization"], result: "Basic content presence" },
-      { tier: "standard", name: "Content Growth", price: "R4,000 – R6,000/mo", includes: ["3–4 blog posts", "SEO optimization", "Topic research"], result: "Improved SEO + education" },
-      { tier: "premium", name: "Content Authority", price: "R7,000 – R12,000/mo", includes: ["6+ blog posts", "Advanced SEO strategy", "Content funnel (awareness → conversion)"], result: "Authority positioning" },
+      { tier: "basic", name: "Content Starter", price: "R2,000 – R3,500/mo", includes: ["2 blog posts/month", "Search-friendly formatting"], result: "Basic content presence" },
+      { tier: "standard", name: "Content Growth", price: "R4,000 – R6,000/mo", includes: ["3–4 blog posts", "Keyword-focused topics", "Topic research"], result: "Patient education focus" },
+      { tier: "premium", name: "Content Authority", price: "R7,000 – R12,000/mo", includes: ["6+ blog posts", "Topic strategy & planning", "Content that guides readers to book"], result: "Authority positioning" },
     ],
   },
   {
@@ -186,7 +189,7 @@ export const serviceDetails: ServiceDetail[] = [
     ],
     tiers: [
       { tier: "basic", name: "Logo Only", price: "R1,500 – R3,000", includes: ["Logo design"] },
-      { tier: "standard", name: "Brand Foundation", price: "R4,000 – R7,000", includes: ["Logo + colors + typography"] },
+      { tier: "standard", name: "Brand Foundation", price: "R4,500", includes: ["Logo + colors + typography"] },
       { tier: "premium", name: "Full Brand Identity", price: "R8,000 – R12,000", includes: ["Full brand identity", "Brand guidelines", "Templates"] },
     ],
   },

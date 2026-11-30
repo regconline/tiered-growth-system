@@ -6,6 +6,8 @@ import {
 } from "lucide-react";
 import AnimateIn from "@/components/AnimateIn";
 import InquiryForm from "@/components/InquiryForm";
+import Showcase from "@/components/Showcase";
+import PracticePackages from "@/components/PracticePackages";
 import JsonLd from "@/components/JsonLd";
 import { ServiceIcon, DomainIcon } from "@/components/ServiceIcon";
 import { serviceDetails } from "@/data/serviceDetails";
@@ -34,7 +36,7 @@ const faqs = [
   },
   {
     q: "How quickly will I see results?",
-    a: "A new website can start generating enquiries within days of launch. Social media, content and reviews build trust steadily, with stronger results as consistency compounds over the following months.",
+    a: "A new website or a social media ad campaign can generate enquiries within days of launch. Organic social media and content usually show movement within 30–60 days, with stronger, compounding gains from month four onward.",
   },
   {
     q: "Do I have to sign a long-term contract?",
@@ -218,6 +220,33 @@ export default function HomePage() {
       </section>
 
       {/* ── Process ──────────────────────────────────────── */}
+      {/* Practice packages */}
+      <section className="py-20 md:py-28" id="packages">
+        <div className="container max-w-6xl px-4">
+          <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
+            <span className="section-label">Monthly packages</span>
+            <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">One monthly package. Everything handled.</h2>
+            <p className="mt-4 text-lg text-muted-foreground">Website care, social media, ads, articles and reviews in one simple monthly fee.</p>
+          </AnimateIn>
+          <PracticePackages />
+        </div>
+      </section>
+
+      {/* Client work */}
+      <section className="section-tint py-20 md:py-28" id="our-work">
+        <div className="container max-w-6xl px-4">
+          <AnimateIn className="mb-12 flex flex-wrap items-end justify-between gap-6">
+            <div className="max-w-2xl">
+              <span className="section-label">Our work</span>
+              <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">Websites we&apos;ve built for practices</h2>
+              <p className="mt-4 text-lg text-muted-foreground">Live websites for doctors and specialists across South Africa. Tap any preview to visit the site.</p>
+            </div>
+            <Link href="/services/website-services/" className="btn-secondary">Website packages <ArrowRight className="h-4 w-4" /></Link>
+          </AnimateIn>
+          <Showcase />
+        </div>
+      </section>
+
       <section className="py-20 md:py-28">
         <div className="container max-w-6xl px-4">
           <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
@@ -256,7 +285,7 @@ export default function HomePage() {
                 {[
                   "No fake reviews, testimonials or guaranteed-outcome claims",
                   "POPIA-compliant forms, tracking and patient data handling",
-                  "Clear pricing in rand, month-to-month with no lock-in",
+                  "Plain-English monthly reports focused on enquiries and bookings",
                 ].map((p) => (
                   <li key={p} className="flex items-start gap-3 text-foreground">
                     <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-secondary" /> {p}

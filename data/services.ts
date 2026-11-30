@@ -12,7 +12,7 @@ export const services = [
           "Mobile-friendly design",
           "WhatsApp click-to-chat",
           "Contact form + Google Maps",
-          "Basic SEO setup",
+          "Search-friendly page structure",
         ],
         result: "Online presence + basic patient inquiries",
       },
@@ -26,7 +26,7 @@ export const services = [
           "Service-specific sections",
           "Testimonials + FAQ",
           "Speed optimization",
-          "Local SEO structure (rank on Google)",
+          "Location-focused pages for your area",
         ],
         result: "Consistent patient leads",
       },
@@ -38,9 +38,9 @@ export const services = [
           "8–15 pages",
           "Advanced booking system",
           "Landing pages per service",
-          "WhatsApp automation integration",
-          "Conversion optimization (CTAs, funnels)",
-          "Analytics tracking setup",
+          "WhatsApp chat widget",
+          "Clear calls-to-action on every page",
+          "Blog section set up",
         ],
         result: "Automated patient acquisition system",
       },
@@ -53,7 +53,7 @@ export const services = [
       {
         tier: "basic" as const,
         name: "Presence",
-        price: "R3,000 – R5,000/mo",
+        price: "R4,500 – R7,500/mo (incl. 50% ad budget)",
         includes: [
           "8 posts/month",
           "Basic designs (posters)",
@@ -65,7 +65,7 @@ export const services = [
       {
         tier: "standard" as const,
         name: "Engagement",
-        price: "R6,000 – R10,000/mo",
+        price: "R9,000 – R15,000/mo (incl. 50% ad budget)",
         includes: [
           "12–16 posts/month",
           "Mix of posters + carousels",
@@ -77,7 +77,7 @@ export const services = [
       {
         tier: "premium" as const,
         name: "Authority & Growth",
-        price: "R12,000 – R20,000/mo",
+        price: "R18,000 – R30,000/mo (incl. 50% ad budget)",
         includes: [
           "20+ posts/month",
           "Video content (Reels)",
@@ -97,15 +97,15 @@ export const services = [
         tier: "basic" as const,
         name: "Content Starter",
         price: "R2,000 – R3,500/mo",
-        includes: ["2 blog posts/month", "Basic SEO optimization"],
+        includes: ["2 blog posts/month", "Search-friendly formatting"],
         result: "Basic content presence",
       },
       {
         tier: "standard" as const,
         name: "Content Growth",
         price: "R4,000 – R6,000/mo",
-        includes: ["3–4 blog posts", "SEO optimization", "Topic research"],
-        result: "Improved SEO + education",
+        includes: ["3–4 blog posts", "Keyword-focused topics", "Topic research"],
+        result: "Patient education focus",
       },
       {
         tier: "premium" as const,
@@ -113,8 +113,8 @@ export const services = [
         price: "R7,000 – R12,000/mo",
         includes: [
           "6+ blog posts",
-          "Advanced SEO strategy",
-          "Content funnel (awareness → conversion)",
+          "Topic strategy & planning",
+          "Content that guides readers to book",
         ],
         result: "Authority positioning",
       },
@@ -162,7 +162,7 @@ export const services = [
       {
         tier: "standard" as const,
         name: "Brand Foundation",
-        price: "R4,000 – R7,000",
+        price: "R4,500",
         includes: ["Logo + colors + typography"],
       },
       {

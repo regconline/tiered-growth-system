@@ -6,6 +6,7 @@ import { itemList, pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import AnimateIn from "@/components/AnimateIn";
 import JsonLd from "@/components/JsonLd";
+import PracticePackages from "@/components/PracticePackages";
 import { ServiceIcon } from "@/components/ServiceIcon";
 
 export const metadata: Metadata = pageMetadata({
@@ -23,7 +24,7 @@ export default function ServicesPage() {
         crumbs={[{ name: "Home", path: "/" }, { name: "Services", path: "/services/" }]}
         eyebrow="Services"
         title={<>Healthcare marketing services, <span className="text-gradient-hero">done properly</span></>}
-        subtitle="Pick a single service or combine them into a complete digital partnership. Every package is built for South African practices and priced transparently in rand."
+        subtitle="Pick a single service, or choose a monthly package that combines them. Every package is built for South African practices and priced transparently in rand."
       />
 
       <section className="py-16 md:py-24">
@@ -63,6 +64,17 @@ export default function ServicesPage() {
             </div>
             <Link href="/contact/" className="btn-primary shrink-0">Get a recommendation <ArrowRight className="h-4 w-4" /></Link>
           </AnimateIn>
+                </div>
+      </section>
+
+      <section id="packages" className="section-tint scroll-mt-24 py-16 md:py-24">
+        <div className="container max-w-6xl px-4">
+          <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
+            <span className="section-label">Monthly packages</span>
+            <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">Prefer one monthly package?</h2>
+            <p className="mt-4 text-muted-foreground">Website care, social media, ads, articles and reviews combined into one simple monthly fee.</p>
+          </AnimateIn>
+          <PracticePackages />
         </div>
       </section>
     </>

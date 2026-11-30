@@ -143,14 +143,11 @@ export function getCategories(): { name: string; count: number }[] {
 
 /** Which service page each blog category should feed (internal linking for SEO). */
 export const CATEGORY_SERVICE: Record<string, string> = {
-  SEO: "website-services",
-  "Google Ads": "website-services",
+  "Google Ads": "social-media",
   "Website Development": "website-services",
   "Social Media": "social-media",
   "Content Marketing": "content-marketing",
   Reputation: "reputation-management",
-  "Patient Communication": "website-services",
-  Compliance: "content-marketing",
   "Digital Marketing": "website-services",
 };
 
