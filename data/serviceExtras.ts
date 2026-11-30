@@ -68,7 +68,7 @@ export const serviceExtras: Record<string, ServiceExtra> = {
   "content-marketing": {
     metaTitle: "Healthcare Content Marketing & Medical Blog Writing",
     metaDescription:
-      "Blog posts and patient education articles for South African practices. Medically careful, compliant and written to rank on Google. From R2,000/month.",
+      "Blog posts and patient education articles for South African practices. Medically careful, compliant and written to rank on Google. From R3,000/month.",
     keywords: ["healthcare content marketing", "medical blog writing", "patient education content", "SEO content for doctors"],
     idealFor: [
       "Practices that want to rank for symptom and treatment searches",
@@ -118,7 +118,7 @@ export const serviceExtras: Record<string, ServiceExtra> = {
   branding: {
     metaTitle: "Healthcare Branding & Logo Design for Medical Practices",
     metaDescription:
-      "Professional logos, colour palettes, brand guidelines and stationery for South African doctors, dentists and clinics. Build a brand patients trust. From R1,500.",
+      "Professional logos, colour palettes, brand guidelines and stationery for South African doctors, dentists and clinics. Build a brand patients trust. Full brand identity for R4,500.",
     keywords: ["medical practice logo design", "healthcare branding South Africa", "dental practice branding", "doctor letterhead design"],
     idealFor: [
       "New practices launching their identity",

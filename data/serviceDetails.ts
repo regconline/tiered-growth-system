@@ -126,7 +126,7 @@ export const serviceDetails: ServiceDetail[] = [
       { step: "Measure", description: "Track rankings, traffic, and conversions from content." },
     ],
     tiers: [
-      { tier: "basic", name: "Content Starter", price: "R2,000 – R3,500/mo", includes: ["2 blog posts/month", "Search-friendly formatting"], result: "Basic content presence" },
+      { tier: "basic", name: "Content Starter", price: "R3,000/mo", includes: ["2 blog posts/month", "Search-friendly formatting"], result: "Basic content presence" },
       { tier: "standard", name: "Content Growth", price: "R4,000 – R6,000/mo", includes: ["3–4 blog posts", "Keyword-focused topics", "Topic research"], result: "Patient education focus" },
       { tier: "premium", name: "Content Authority", price: "R7,000 – R12,000/mo", includes: ["6+ blog posts", "Topic strategy & planning", "Content that guides readers to book"], result: "Authority positioning" },
     ],
@@ -188,9 +188,7 @@ export const serviceDetails: ServiceDetail[] = [
       { step: "Deliver", description: "Complete brand package with guidelines and templates." },
     ],
     tiers: [
-      { tier: "basic", name: "Logo Only", price: "R1,500 – R3,000", includes: ["Logo design"] },
-      { tier: "standard", name: "Brand Foundation", price: "R4,500", includes: ["Logo + colors + typography"] },
-      { tier: "premium", name: "Full Brand Identity", price: "R8,000 – R12,000", includes: ["Full brand identity", "Brand guidelines", "Templates"] },
+      { tier: "premium", name: "Full Brand Identity", price: "R4,500", includes: ["Custom logo design", "Colour palette & typography", "Brand guidelines", "Business card & letterhead design", "Social media templates"], result: "A complete, professional brand" },
     ],
   },
 ];
