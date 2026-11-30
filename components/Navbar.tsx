@@ -149,6 +149,7 @@ export default function Navbar() {
               </div>
             </li>
 
+            <li><Link href="/services/#packages" className={link(false)}>Packages</Link></li>
             <li><Link href="/locations/" className={link(locActive)}>Locations</Link></li>
             <li><Link href="/blog/" className={link(active("/blog", true))}>Blog</Link></li>
             <li><Link href="/contact/" className={link(active("/contact"))}>Contact</Link></li>
@@ -223,6 +224,7 @@ export default function Navbar() {
               </li>
             ))}
             {[
+              { href: "/services/#packages", label: "Packages" },
               { href: "/locations/", label: "Locations" },
               { href: "/blog/", label: "Blog" },
               { href: "/contact/", label: "Contact" },
