@@ -193,7 +193,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
             <span className="section-label">Packages &amp; pricing</span>
             <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">Transparent pricing in rand</h2>
-            <p className="mt-4 text-muted-foreground">Three clear options to match your stage and budget. Final quotes depend on scope — no hidden extras.</p>
+            <p className="mt-4 text-muted-foreground">{service.tiers.length === 1 ? "One clear price for everything your practice needs. No hidden extras." : "Three clear options to match your stage and budget. Final quotes depend on scope — no hidden extras."}</p>
           </AnimateIn>
           {service.slug === "social-media" && (
             <AnimateIn className="mx-auto mb-10 max-w-3xl rounded-2xl border border-secondary/30 bg-card p-5 text-center md:p-6">
@@ -206,7 +206,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               </p>
             </AnimateIn>
           )}
-          <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-3">
+          <div className={`grid grid-cols-1 items-stretch gap-6 ${service.tiers.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-3"}`}>
             {service.tiers.map((t, i) => (
               <AnimateIn key={t.tier} delay={i * 90} className="h-full">
                 <TierCard {...t} ctaHref="#enquire" />
