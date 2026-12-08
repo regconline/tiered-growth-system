@@ -10,7 +10,6 @@ import { SHOWCASE } from "@/data/showcase";
  * Leave the array empty if there is nothing extra.
  */
 export const EXTRA_NOTES: string[] = [
-  // "Website special: 50% off — R3,250 once-off (normally R6,500), includes design, development, domain and 1 year hosting.",
 ];
 
 /**
