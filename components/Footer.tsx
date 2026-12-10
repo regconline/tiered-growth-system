@@ -89,6 +89,7 @@ export default function Footer() {
               {serviceDetails.map((s) => (
                 <li key={s.slug}><Link href={`/services/${s.slug}/`} className={colLink}>{s.title}</Link></li>
               ))}
+              <li><Link href="/practicedesk/" className={colLink}>RegC PracticeDesk</Link></li>
             </ul>
           </div>
 

@@ -57,6 +57,17 @@ export default function ServicesPage() {
             })}
           </div>
 
+          <AnimateIn className="mt-6">
+            <Link href="/practicedesk/" className="card card-hover group flex flex-col gap-5 p-7 md:flex-row md:items-center md:justify-between">
+              <div>
+                <span className="chip">New · Practice software</span>
+                <h2 className="mt-4 font-display text-xl font-bold text-foreground group-hover:text-secondary transition-colors">RegC PracticeDesk</h2>
+                <p className="mt-2 max-w-2xl text-muted-foreground">Run your whole practice from one place: online bookings, digital patient files, private video consults, scripts &amp; sick notes, and claim-ready invoices. Solo from R799/month with a 30-day free trial.</p>
+              </div>
+              <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-secondary">Features, pricing &amp; demo <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
+            </Link>
+          </AnimateIn>
+
           <AnimateIn className="card mt-14 flex flex-col items-center justify-between gap-6 p-8 text-center md:flex-row md:text-left">
             <div>
               <h2 className="font-display text-2xl font-bold text-foreground">Not sure where to start?</h2>

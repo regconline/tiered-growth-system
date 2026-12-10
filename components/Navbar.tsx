@@ -54,7 +54,7 @@ export default function Navbar() {
   const locActive = path.startsWith("/locations") || path.startsWith("/healthcare-marketing");
 
   const link = (isActive: boolean) =>
-    `relative px-3 py-2 rounded-lg text-[14px] font-medium transition-colors ${
+    `relative whitespace-nowrap px-2.5 xl:px-3 py-2 rounded-lg text-[14px] font-medium transition-colors ${
       isActive ? "text-foreground" : "text-foreground/70 hover:text-foreground"
     } after:absolute after:left-3 after:right-3 after:-bottom-0.5 after:h-[2px] after:rounded-full after:bg-gradient-to-r after:from-[#c4317a] after:to-[#9b3fc4] after:transition-transform after:duration-300 after:origin-left ${
       isActive ? "after:scale-x-100" : "after:scale-x-0 hover:after:scale-x-100"
@@ -150,14 +150,15 @@ export default function Navbar() {
             </li>
 
             <li><Link href="/services/#packages" className={link(false)}>Packages</Link></li>
+            <li><Link href="/practicedesk/" className={link(active("/practicedesk"))}>PracticeDesk</Link></li>
             <li><Link href="/locations/" className={link(locActive)}>Locations</Link></li>
-            <li><Link href="/blog/" className={link(active("/blog", true))}>Blog</Link></li>
+            <li className="hidden xl:block"><Link href="/blog/" className={link(active("/blog", true))}>Blog</Link></li>
             <li><Link href="/contact/" className={link(active("/contact"))}>Contact</Link></li>
           </ul>
 
           <div className="flex items-center gap-2">
             <ThemeToggle />
-            <Link href="/contact/" className="btn-primary hidden !py-2.5 sm:inline-flex">
+            <Link href="/contact/" className="btn-primary hidden whitespace-nowrap !py-2.5 sm:inline-flex">
               Free consultation <ArrowRight className="h-4 w-4" />
             </Link>
             <button
@@ -225,6 +226,7 @@ export default function Navbar() {
             ))}
             {[
               { href: "/services/#packages", label: "Packages" },
+              { href: "/practicedesk/", label: "PracticeDesk" },
               { href: "/locations/", label: "Locations" },
               { href: "/blog/", label: "Blog" },
               { href: "/contact/", label: "Contact" },

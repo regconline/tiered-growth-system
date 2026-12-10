@@ -24,6 +24,7 @@ const HAS_CUSTOM_SENDER = Boolean(process.env.RESEND_FROM_EMAIL);
 const LIMITS = {
   name: 120, practice: 160, email: 200, phone: 40, service: 120, package: 120,
   practiceType: 120, timeline: 60, message: 1500, source: 60, page: 200,
+  practitioners: 60, consultMode: 60, currentSystem: 80, demoTime: 60,
 } as const;
 type Field = keyof typeof LIMITS;
 
@@ -111,7 +112,9 @@ export async function POST(req: Request) {
 
     if (!d.name || d.name.length < 2) return NextResponse.json({ error: "Please enter your full name." }, { status: 400 });
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email)) return NextResponse.json({ error: "Please enter a valid email address." }, { status: 400 });
-    if (!d.message || d.message.length < 10) return NextResponse.json({ error: "Please tell us a little more (at least 10 characters)." }, { status: 400 });
+    const isPracticeDesk = d.source === "practicedesk-demo";
+    if (isPracticeDesk && !d.package) return NextResponse.json({ error: "Please choose a plan." }, { status: 400 });
+    if (!isPracticeDesk && (!d.message || d.message.length < 10)) return NextResponse.json({ error: "Please tell us a little more (at least 10 characters)." }, { status: 400 });
     if (body.consent !== true) return NextResponse.json({ error: "Please confirm we may contact you." }, { status: 400 });
 
     if (!process.env.RESEND_API_KEY) {
@@ -123,7 +126,9 @@ export async function POST(req: Request) {
     }
 
     const subjectService = d.service ? ` · ${d.service}` : "";
-    const subject = `New enquiry${subjectService} — ${d.name}${d.practice ? ` (${d.practice})` : ""}`;
+    const subject = isPracticeDesk
+      ? `PracticeDesk demo request · ${d.package} — ${d.name}${d.practice ? ` (${d.practice})` : ""}`
+      : `New enquiry${subjectService} — ${d.name}${d.practice ? ` (${d.practice})` : ""}`;
     const submitted = new Date().toLocaleString("en-ZA", { timeZone: "Africa/Johannesburg" });
     const waNumber = d.phone.replace(/[^\d]/g, "").replace(/^0/, "27");
 
@@ -141,7 +146,11 @@ export async function POST(req: Request) {
           ${row("Email", `<a href="mailto:${esc(d.email)}" style="color:#c4317a">${esc(d.email)}</a>`)}
           ${row("Phone", d.phone ? `${esc(d.phone)}${waNumber.length >= 10 ? ` · <a href="https://wa.me/${waNumber}" style="color:#1fa855">WhatsApp</a>` : ""}` : "")}
           ${row("Service", esc(d.service))}
-          ${row("Package", esc(d.package))}
+          ${row(isPracticeDesk ? "Plan" : "Package", esc(d.package))}
+          ${row("Practitioners", esc(d.practitioners))}
+          ${row("Consults", esc(d.consultMode))}
+          ${row("Current system", esc(d.currentSystem))}
+          ${row("Demo time", esc(d.demoTime))}
           ${row("Practice type", esc(d.practiceType))}
           ${row("Timeline", esc(d.timeline))}
           ${row("Message", esc(d.message))}
@@ -156,7 +165,8 @@ export async function POST(req: Request) {
     const text = [
       `New enquiry — ${d.service || "General"}`,
       `Name: ${d.name}`, `Practice: ${d.practice}`, `Email: ${d.email}`, `Phone: ${d.phone}`,
-      `Package: ${d.package}`, `Practice type: ${d.practiceType}`, `Timeline: ${d.timeline}`,
+      `${isPracticeDesk ? "Plan" : "Package"}: ${d.package}`, `Practice type: ${d.practiceType}`, `Timeline: ${d.timeline}`,
+      `Practitioners: ${d.practitioners}`, `Consults: ${d.consultMode}`, `Current system: ${d.currentSystem}`, `Demo time: ${d.demoTime}`,
       "", d.message, "", `Page: ${d.page} · Source: ${d.source} · ${submitted}`,
     ].join("\n");
 

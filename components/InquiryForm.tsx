@@ -16,6 +16,7 @@ export const SERVICE_OPTIONS = [
   "Practice Essentials package",
   "Practice Growth package",
   "Practice Premium package",
+  "RegC PracticeDesk (practice software)",
   "Website Services",
   "Social Media Management",
   "Content Marketing",
