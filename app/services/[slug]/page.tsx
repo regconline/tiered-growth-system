@@ -8,6 +8,7 @@ import { SITE } from "@/data/site";
 import { getPostBySlug } from "@/lib/blog";
 import { abs, faqSchema, pageMetadata } from "@/lib/seo";
 import TierCard from "@/components/TierCard";
+import { SERVICE_TIER_PAY, payLink } from "@/data/payLinks";
 import PageHero from "@/components/PageHero";
 import AnimateIn from "@/components/AnimateIn";
 import InquiryForm from "@/components/InquiryForm";
@@ -209,7 +210,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <div className={`grid grid-cols-1 items-stretch gap-6 ${service.tiers.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-3"}`}>
             {service.tiers.map((t, i) => (
               <AnimateIn key={t.tier} delay={i * 90} className="h-full">
-                <TierCard {...t} ctaHref="#enquire" />
+                <TierCard
+                  {...t}
+                  ctaHref="#enquire"
+                  payHref={payLink(SERVICE_TIER_PAY[`${service.slug}:${t.tier}`]?.key)}
+                  payMonthly={SERVICE_TIER_PAY[`${service.slug}:${t.tier}`]?.monthly}
+                />
               </AnimateIn>
             ))}
           </div>

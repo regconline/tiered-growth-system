@@ -25,6 +25,17 @@ Add these in **Vercel → Project → Settings → Environment Variables**, then
 
 Until `RESEND_API_KEY` is set, forms show a friendly message with a one-tap "send this enquiry on WhatsApp" fallback, so no lead is lost.
 
+## Online payments (Paystack)
+
+Clients pay on Paystack's own pages, so the site holds no Paystack keys. Paystack charges monthly plans automatically and emails the client a receipt for every payment.
+
+1. In the Paystack dashboard, **Settings → Preferences**: send transaction receipts to customers (and your own email).
+2. **Plans → New Plan** (interval Monthly), ticking "create a Subscription Page", for each monthly item: Practice Essentials R5,250, Practice Growth R8,250, Practice Premium R12,750, Content Starter R3,000.
+3. **Payment Pages → New → One-time**, fixed amount, for Branding R4,500; and one more with no fixed amount for quotes, deposits and balances.
+4. Paste each page link into `data/payLinks.ts`. A Pay button appears for every filled-in link; empty ones stay hidden.
+
+Clients cancel a subscription from the "Manage subscription" button in Paystack's emails, or you can cancel it under Subscriptions in the dashboard.
+
 ## Content
 
 - **Blog posts:** add a Markdown file to `content/blog/` (front matter: `title`, `description`, `pubDate`, `category`, `tags`, `heroEmoji`). A `## Frequently asked questions` section with `**Question?**` lines automatically becomes FAQ rich-result schema.

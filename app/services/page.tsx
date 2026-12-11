@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, CreditCard } from "lucide-react";
 import { serviceDetails } from "@/data/serviceDetails";
 import { itemList, pageMetadata } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
@@ -8,6 +8,7 @@ import AnimateIn from "@/components/AnimateIn";
 import JsonLd from "@/components/JsonLd";
 import PracticePackages from "@/components/PracticePackages";
 import { ServiceIcon } from "@/components/ServiceIcon";
+import { payLink } from "@/data/payLinks";
 
 export const metadata: Metadata = pageMetadata({
   title: "Healthcare Marketing Services & Pricing",
@@ -17,6 +18,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function ServicesPage() {
+  const agreedAmountLink = payLink("agreed-amount");
   return (
     <>
       <JsonLd data={itemList(serviceDetails, (s) => ({ name: s.title, url: `/services/${s.slug}/`, description: s.tagline }))} />
@@ -67,6 +69,18 @@ export default function ServicesPage() {
               <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-secondary">Features, pricing &amp; demo <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>
           </AnimateIn>
+
+          {agreedAmountLink && (
+            <AnimateIn className="card mt-6 flex flex-col items-center justify-between gap-6 p-8 text-center md:flex-row md:text-left">
+              <div>
+                <h2 className="font-display text-2xl font-bold text-foreground">Already have a quote?</h2>
+                <p className="mt-1 text-muted-foreground">Pay your deposit, balance or agreed amount securely by card. Paystack emails your receipt straight away.</p>
+              </div>
+              <a href={agreedAmountLink} target="_blank" rel="noopener noreferrer" className="btn-primary shrink-0">
+                <CreditCard className="h-4 w-4" /> Pay online
+              </a>
+            </AnimateIn>
+          )}
 
           <AnimateIn className="card mt-14 flex flex-col items-center justify-between gap-6 p-8 text-center md:flex-row md:text-left">
             <div>

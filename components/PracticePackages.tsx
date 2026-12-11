@@ -3,6 +3,7 @@ import { ArrowRight, MonitorSmartphone } from "lucide-react";
 import TierCard from "@/components/TierCard";
 import AnimateIn from "@/components/AnimateIn";
 import { PRACTICE_PACKAGES, packagePricing } from "@/data/packages";
+import { PACKAGE_PAY, payLink } from "@/data/payLinks";
 
 export default function PracticePackages() {
   return (
@@ -20,6 +21,8 @@ export default function PracticePackages() {
                 includes={p.includes}
                 result={p.result}
                 ctaHref={`/contact/?service=${encodeURIComponent(`${p.name} package`)}`}
+                payHref={payLink(PACKAGE_PAY[p.name])}
+                payMonthly
               />
             </AnimateIn>
           );

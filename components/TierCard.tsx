@@ -1,4 +1,4 @@
-import { Check, ArrowRight } from "lucide-react";
+import { Check, ArrowRight, CreditCard } from "lucide-react";
 
 type TierLevel = "basic" | "standard" | "premium";
 
@@ -11,6 +11,10 @@ interface Props {
   result?: string;
   /** anchor for the enquiry CTA (e.g. "#enquire") */
   ctaHref?: string;
+  /** Paystack payment link; shows a Pay button when set */
+  payHref?: string;
+  /** true for monthly subscriptions (button reads "Subscribe") */
+  payMonthly?: boolean;
 }
 
 const config = {
@@ -19,7 +23,7 @@ const config = {
   premium: { label: "Premium", badge: "tier-premium-badge", border: "tier-premium-border", bg: "tier-premium-bg" },
 } as const;
 
-export default function TierCard({ tier, name, price, priceNote, includes, result, ctaHref }: Props) {
+export default function TierCard({ tier, name, price, priceNote, includes, result, ctaHref, payHref, payMonthly }: Props) {
   const c = config[tier];
   const featured = tier === "standard";
   return (
@@ -50,9 +54,27 @@ export default function TierCard({ tier, name, price, priceNote, includes, resul
             <span className="text-secondary">Outcome:</span> {result}
           </p>
         )}
+        {payHref && (
+          <a
+            href={payHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-pay={name}
+            className="btn-primary mt-6 w-full"
+          >
+            <CreditCard className="h-4 w-4" /> {payMonthly ? "Subscribe & pay online" : "Pay online"}
+          </a>
+        )}
+        {payHref && (
+          <p className="mt-2 text-center text-[11px] text-muted-foreground">Secure card payment by Paystack · receipt emailed to you</p>
+        )}
         {ctaHref && (
-          <a href={ctaHref} data-package={name} className={`mt-6 w-full ${featured ? "btn-primary" : "btn-secondary"}`}>
-            Enquire about {name} <ArrowRight className="h-4 w-4" />
+          <a
+            href={ctaHref}
+            data-package={name}
+            className={`${payHref ? "mt-3" : "mt-6"} w-full ${featured && !payHref ? "btn-primary" : "btn-secondary"}`}
+          >
+            {payHref ? "Ask a question first" : <>Enquire about {name}</>} <ArrowRight className="h-4 w-4" />
           </a>
         )}
       </div>
