@@ -143,6 +143,7 @@ export default function Footer() {
             <Link href="/blog/" className="hover:text-white/80">Blog</Link>
             <Link href="/contact/" className="hover:text-white/80">Contact</Link>
             <Link href="/privacy-policy/" className="hover:text-white/80">Privacy policy</Link>
+            <a href="https://app.regcdigital.co.za/platform/" rel="nofollow" className="hover:text-white/80">Platform sign-in</a>
             <Link href="/sitemap.xml" prefetch={false} className="hover:text-white/80">Sitemap</Link>
           </nav>
         </div>
