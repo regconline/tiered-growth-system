@@ -37,7 +37,7 @@ export default function PracticePackages() {
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#ffb3cc]">Add to any package · New</p>
                 <h3 className="mt-1 font-display text-2xl font-extrabold">RegC PracticeDesk</h3>
-                <p className="mt-1 max-w-xl text-white/80">Practice software for bookings, patient files, video consults, scripts &amp; sick notes and invoicing. Solo from <strong className="text-white">R799/month</strong> with a 30-day free trial; Practice from <strong className="text-white">R2,299/month</strong>.</p>
+                <p className="mt-1 max-w-xl text-white/80">Practice software for bookings, patient files, video consults, scripts &amp; sick notes and invoicing. Solo from <strong className="text-white">R799/month</strong> with a free trial of 14 days or 10 consultations, whichever comes first; Practice from <strong className="text-white">R2,299/month</strong>.</p>
               </div>
             </div>
             <div className="flex shrink-0 flex-wrap gap-3">

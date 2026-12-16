@@ -11,7 +11,7 @@ const ReCAPTCHA = dynamic(() => import("react-google-recaptcha"), { ssr: false }
 const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "";
 
 export const PD_PLAN_OPTIONS = [
-  "Solo — 30-day free trial",
+  "Solo — free trial (14 days or 10 consultations)",
   "Practice — free demo",
   "Group — 20+ practitioners or several sites",
   "Not sure — please advise",

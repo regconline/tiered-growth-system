@@ -43,7 +43,7 @@ export const PD_PLANS: PdPlan[] = [
     from: false,
     price: "R799",
     lines: ["50 consultations included", "R45 per extra consultation", "Never more than R3,750/month"],
-    highlight: "30-day FREE trial",
+    highlight: "FREE trial: 14 days or 10 consultations",
     cta: "Start my free trial",
   },
   {
@@ -66,7 +66,7 @@ export const PD_TABLE: { label: string; solo: string; practice: string; strong?:
   { label: "Practitioners", solo: "1", practice: "5 included, more on quote" },
   { label: "Staff logins", solo: "1 receptionist", practice: "Unlimited" },
   { label: "Website", solo: "Website & booking page", practice: "Own domain, website & branding" },
-  { label: "Try it first", solo: "30-day free trial", practice: "Free demo" },
+  { label: "Try it first", solo: "Free trial: 14 days or 10 consultations, whichever comes first", practice: "Free demo" },
   { label: "Setup & training", solo: "Free, no setup fee", practice: "Free, no setup fee" },
 ];
 

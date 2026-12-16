@@ -62,7 +62,7 @@ export default function ServicesPage() {
               <div>
                 <span className="chip">New · Practice software</span>
                 <h2 className="mt-4 font-display text-xl font-bold text-foreground group-hover:text-secondary transition-colors">RegC PracticeDesk</h2>
-                <p className="mt-2 max-w-2xl text-muted-foreground">Run your whole practice from one place: online bookings, digital patient files, private video consults, scripts &amp; sick notes, and claim-ready invoices. Solo from R799/month with a 30-day free trial.</p>
+                <p className="mt-2 max-w-2xl text-muted-foreground">Run your whole practice from one place: online bookings, digital patient files, private video consults, scripts &amp; sick notes, and claim-ready invoices. Solo from R799/month with a free trial of 14 days or 10 consultations, whichever comes first.</p>
               </div>
               <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-secondary">Features, pricing &amp; demo <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>
