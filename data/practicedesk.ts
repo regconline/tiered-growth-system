@@ -67,7 +67,7 @@ export const PD_TABLE: { label: string; solo: string; practice: string; strong?:
   { label: "Staff logins", solo: "1 receptionist", practice: "Unlimited" },
   { label: "Website", solo: "Website & booking page", practice: "Own domain, website & branding" },
   { label: "Try it first", solo: "30-day free trial", practice: "Free demo" },
-  { label: "Once-off setup & training", solo: "R1,500", practice: "R3,500" },
+  { label: "Setup & training", solo: "Free, no setup fee", practice: "Free, no setup fee" },
 ];
 
 export const PD_EXAMPLES = [
@@ -79,7 +79,7 @@ export const PD_CHIPS = [
   "Pay only for consultations done & paid",
   "Cancelled bookings never count",
   "No long contracts",
-  "Setup & training included in onboarding",
+  "No setup fees: free setup & training",
 ];
 
 export const PD_FAQ = [
@@ -93,7 +93,7 @@ export const PD_FAQ = [
   },
   {
     q: "How is it billed?",
-    a: "Billed monthly in advance; extra consultations are added to the next month's invoice. A once-off setup and training fee applies (Solo R1,500 · Practice R3,500).",
+    a: "Billed monthly in advance; extra consultations are added to the next month's invoice. There are no setup fees.",
   },
   {
     q: "We have 20+ practitioners or several sites. Can we use it?",
@@ -101,9 +101,9 @@ export const PD_FAQ = [
   },
   {
     q: "Who sets it up and supports us?",
-    a: "Setup, training and local support are provided by RegC Digital.",
+    a: "RegC Digital sets you up and trains your team for free, and gives local support after you go live.",
   },
 ];
 
 export const PD_FINE_PRINT =
-  "Once-off setup fee applies (Solo R1,500 · Practice R3,500). 20+ practitioners or several sites: ask for a Group quote. T&Cs apply.";
+  "No setup fees. 20+ practitioners or several sites: ask for a Group quote. T&Cs apply.";
