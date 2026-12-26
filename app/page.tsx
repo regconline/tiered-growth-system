@@ -93,6 +93,15 @@ export default function HomePage() {
         <div className="container relative max-w-7xl px-4 pb-20 pt-16 md:pb-28 md:pt-24">
           <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
             <div>
+              <Link
+                href="/contact/"
+                className="enter enter-1 group mb-4 inline-flex max-w-full items-center gap-2.5 rounded-full border border-[#ff7aa8]/40 bg-gradient-to-r from-[#c4317a]/25 to-[#7b2d9e]/25 py-1.5 pl-1.5 pr-4 text-sm text-white shadow-[0_10px_30px_-12px_rgba(196,49,122,0.7)] backdrop-blur transition hover:border-[#ff7aa8]/70"
+              >
+                <span className="rounded-full bg-[#c4317a] px-2.5 py-0.5 text-xs font-bold tracking-wide text-white">2027</span>
+                <span className="font-semibold">Take over 2027 with your growth partner</span>
+                <ArrowRight className="h-3.5 w-3.5 shrink-0 text-[#ff9ab8] transition group-hover:translate-x-0.5" />
+              </Link>
+              <br />
               <span className="hero-label enter enter-1"><Sparkles className="h-3.5 w-3.5" /> Healthcare marketing specialists · South Africa</span>
               <h1 className="enter enter-2 mt-6 font-display text-[2.6rem] font-extrabold leading-[1.04] text-white sm:text-5xl lg:text-[4rem] text-balance">
                 More patients. <br className="hidden sm:block" />
@@ -100,6 +109,9 @@ export default function HomePage() {
               </h1>
               <p className="enter enter-3 mt-6 max-w-xl text-lg leading-relaxed text-white/75 md:text-xl">
                 REGC Digital builds fast medical websites, ranks practices on Google and runs compliant ads and social media — so the right patients find you, trust you and book.
+              </p>
+              <p className="enter enter-3 mt-4 max-w-xl text-base font-semibold leading-relaxed text-[#ffb3cf] md:text-lg">
+                Make 2027 the year your practice owns its area online. We&rsquo;re your growth partner every step of the way.
               </p>
               <div className="enter enter-4 mt-9 flex flex-col gap-3 sm:flex-row">
                 <Link href="/contact/" className="btn-primary !px-7 !py-3.5 text-[15px]">
