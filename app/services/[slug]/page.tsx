@@ -204,7 +204,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
           <p className="mt-8 text-center text-xs text-muted-foreground">
             {service.slug === "social-media"
-              ? "R4,500 is RegC Digital's once-off fee. Ad spend is paid by you, directly to Meta. Prices exclude VAT where applicable."
+              ? "R4,500 a month is RegC Digital's fee, month to month. Ad spend is paid by you, directly to Meta. Prices exclude VAT where applicable."
               : service.slug === "website-services"
               ? "One all-in price. Hosting, SSL and your .co.za domain are included for the first 12 months. Prices exclude VAT where applicable."
               : "Prices exclude VAT where applicable."}

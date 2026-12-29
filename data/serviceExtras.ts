@@ -42,7 +42,7 @@ export const serviceExtras: Record<string, ServiceExtra> = {
   "social-media": {
     metaTitle: "Social Media Management for Medical Practices South Africa",
     metaDescription:
-      "Professional, HPCSA-aligned social media for doctors, dentists and clinics. Facebook, Instagram and Google Business Profile set up, branded and launched for a once-off R4,500.",
+      "Professional, HPCSA-aligned social media for doctors, dentists and clinics. Facebook, Instagram and Google Business Profile managed every month for R4,500 a month, month to month.",
     keywords: ["social media for doctors", "healthcare social media management", "medical practice Instagram", "dental social media marketing South Africa"],
     idealFor: [
       "Practices posting inconsistently or not at all",
@@ -51,16 +51,17 @@ export const serviceExtras: Record<string, ServiceExtra> = {
       "Doctors who don't have time to create content",
     ],
     outcomes: [
-      { title: "Professional presence", text: "Profiles set up and branded, with a month of on-brand posts." },
+      { title: "Consistent presence", text: "Branded posts every month on Facebook, Instagram and Google." },
       { title: "Patient trust", text: "Educational content that shows your expertise and personality." },
       { title: "Compliant by design", text: "No testimonials, before-and-afters or claims that breach council rules." },
     ],
     faqs: [
-      { q: "Does the R4,500 include advertising?", a: "No. R4,500 is RegC Digital's once-off fee for setting up and launching your Facebook, Instagram and Google Business Profile. Your ad spend is paid by you, directly to Meta from your own ad account, so you always see exactly what is spent." },
+      { q: "Does the R4,500 include advertising?", a: "No. R4,500 a month is RegC Digital's fee for managing your Facebook, Instagram and Google Business Profile. Your ad spend is paid by you, directly to Meta from your own ad account, so you always see exactly what is spent." },
       { q: "Which platforms should my practice be on?", a: "For most South African practices, Facebook and Instagram deliver the best reach. TikTok works well for practices that are comfortable on video. We recommend platforms based on your patient demographic." },
       { q: "Can you post before-and-after photos or patient testimonials?", a: "Generally no. HPCSA rules restrict testimonials and before-and-after imagery used to promote services. We create educational and practice-culture content that builds trust compliantly." },
-      { q: "Do I need to approve posts?", a: "Yes. You approve your launch posts before anything is published." },
-      { q: "Do you reply to comments and messages?", a: "Yes, for your launch month we handle comments and pass booking enquiries to your team. We never give medical advice on your behalf. For ongoing management every month, see our monthly practice packages." },
+      { q: "Do I need to approve posts?", a: "Yes. You approve each month's content calendar before anything is published." },
+      { q: "Is there a contract period?", a: "No. Social media management is month to month. You can cancel any month with written notice by the 20th, and it ends at the end of that month." },
+      { q: "Do you reply to comments and messages?", a: "Yes. We reply to comments and pass booking enquiries to your team every month. We never give medical advice on your behalf." },
     ],
     relatedPosts: ["healthcare-social-media-content-ideas", "instagram-vs-facebook-ads-south-africa", "biggest-social-media-mistakes-businesses"],
     related: ["website-services", "branding"],
