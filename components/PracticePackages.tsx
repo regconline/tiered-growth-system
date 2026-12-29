@@ -26,7 +26,7 @@ export default function PracticePackages() {
         })}
       </div>
       <p className="mt-8 text-center text-xs text-muted-foreground">
-        Prices include the 50% ad budget for Facebook &amp; Instagram ads. Prices exclude VAT where applicable.
+        Package prices are RegC Digital&apos;s monthly management fee. Ad spend is separate and paid by you, directly to Meta and Google from your own ad account: at least the package fee each month, and we recommend 1.5 times the fee. Prices exclude VAT where applicable.
       </p>
       <AnimateIn className="mt-10">
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#2a0a40] via-[#3d0b5c] to-[#6a2490] p-7 text-white shadow-xl md:p-9">
@@ -37,12 +37,12 @@ export default function PracticePackages() {
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#ffb3cc]">Add to any package · New</p>
                 <h3 className="mt-1 font-display text-2xl font-extrabold">RegC PracticeDesk</h3>
-                <p className="mt-1 max-w-xl text-white/80">Practice software for bookings, patient files, video consults, scripts &amp; sick notes and invoicing. Solo from <strong className="text-white">R799/month</strong> with a free trial of 14 days or 10 consultations, whichever comes first; Practice from <strong className="text-white">R2,299/month</strong>.</p>
+                <p className="mt-1 max-w-xl text-white/80">Practice software for bookings, patient files, video consults, scripts &amp; sick notes and invoicing. Solo from <strong className="text-white">R799/month</strong>; Practice from <strong className="text-white">R2,299/month</strong>.</p>
               </div>
             </div>
             <div className="flex shrink-0 flex-wrap gap-3">
               <Link href="/practicedesk/" className="btn border border-white/30 bg-white text-[#3d0b5c] hover:bg-white/90">See PracticeDesk <ArrowRight className="h-4 w-4" /></Link>
-              <Link href="/practicedesk/#demo" className="btn border border-white/30 bg-white/10 text-white hover:bg-white/20">Book a free demo</Link>
+              <Link href="/practicedesk/#demo" className="btn border border-white/30 bg-white/10 text-white hover:bg-white/20">Book a strategy call</Link>
             </div>
           </div>
         </div>

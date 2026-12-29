@@ -140,7 +140,7 @@ Test at pagespeed.web.dev on the "Mobile" tab. Anything below 70 is too slow. An
 
 ---
 
-Want a free audit of your site against this checklist? [Send us your URL](/contact/) and we'll send back a one-page report identifying which of these 10 mistakes you're making and what to fix first. Or explore our [website rebuild services](/services/website-services/) if you're ready for a complete refresh.
+Want your site checked against this checklist? [Book a strategy call](/contact/) and we'll show you which of these 10 mistakes you're making and what to fix first. Or explore our [website rebuild services](/services/website-services/) if you're ready for a complete refresh.
 
 <!--
 IMAGE SUGGESTIONS

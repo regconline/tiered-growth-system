@@ -43,10 +43,10 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-white/10 bg-white/[0.04] p-8 md:flex-row md:items-center md:p-10">
           <div>
             <p className="font-display text-2xl font-bold text-white md:text-3xl">Ready for more patient bookings?</p>
-            <p className="mt-2 text-white/60">Get a free, no-obligation review of your practice&apos;s online presence.</p>
+            <p className="mt-2 text-white/60">Book a strategy call about your practice&apos;s online presence.</p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <Link href="/contact/" className="btn-primary">Book a free consultation <ArrowRight className="h-4 w-4" /></Link>
+            <Link href="/contact/" className="btn-primary">Book a strategy call <ArrowRight className="h-4 w-4" /></Link>
             <a
               href={SITE.whatsappUrl}
               target="_blank"

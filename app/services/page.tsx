@@ -62,7 +62,7 @@ export default function ServicesPage() {
               <div>
                 <span className="chip">New · Practice software</span>
                 <h2 className="mt-4 font-display text-xl font-bold text-foreground group-hover:text-secondary transition-colors">RegC PracticeDesk</h2>
-                <p className="mt-2 max-w-2xl text-muted-foreground">Run your whole practice from one place: online bookings, digital patient files, private video consults, scripts &amp; sick notes, and claim-ready invoices. Solo from R799/month with a free trial of 14 days or 10 consultations, whichever comes first.</p>
+                <p className="mt-2 max-w-2xl text-muted-foreground">Run your whole practice from one place: online bookings, digital patient files, private video consults, scripts &amp; sick notes, and claim-ready invoices. Solo from R799/month.</p>
               </div>
               <span className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-secondary">Features, pricing &amp; demo <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
             </Link>
@@ -71,7 +71,7 @@ export default function ServicesPage() {
           <AnimateIn className="card mt-14 flex flex-col items-center justify-between gap-6 p-8 text-center md:flex-row md:text-left">
             <div>
               <h2 className="font-display text-2xl font-bold text-foreground">Not sure where to start?</h2>
-              <p className="mt-1 text-muted-foreground">Book a free consultation and we&apos;ll recommend the right mix for your practice and budget.</p>
+              <p className="mt-1 text-muted-foreground">Book a strategy call and we&apos;ll recommend the right mix for your practice and budget.</p>
             </div>
             <Link href="/contact/" className="btn-primary shrink-0">Get a recommendation <ArrowRight className="h-4 w-4" /></Link>
           </AnimateIn>
@@ -83,7 +83,7 @@ export default function ServicesPage() {
           <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
             <span className="section-label">Monthly packages</span>
             <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">Prefer one monthly package?</h2>
-            <p className="mt-4 text-muted-foreground">Website care, social media, ads, articles and reviews combined into one simple monthly fee.</p>
+            <p className="mt-4 text-muted-foreground">Get found, get booked, then lead your area. One monthly management fee, with your ad spend paid directly to Meta and Google.</p>
           </AnimateIn>
           <PracticePackages />
         </div>

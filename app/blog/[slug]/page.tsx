@@ -128,9 +128,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
 
             <div className="hero-gradient mt-6 rounded-3xl p-8 md:p-10">
               <p className="font-display text-2xl font-extrabold text-white">Want this done for your practice?</p>
-              <p className="mt-2 max-w-lg text-white/70">Book a free consultation and we&apos;ll show you exactly where your practice can win more patients online.</p>
+              <p className="mt-2 max-w-lg text-white/70">Book a strategy call and we&apos;ll show you exactly where your practice can win more patients online.</p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <Link href="/contact/" className="btn-primary">Book a free consultation <ArrowRight className="h-4 w-4" /></Link>
+                <Link href="/contact/" className="btn-primary">Book a strategy call <ArrowRight className="h-4 w-4" /></Link>
                 <Link href="/services/" className="btn-ghost">See services</Link>
               </div>
             </div>
@@ -159,9 +159,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 </nav>
               )}
               <div className="card p-5">
-                <p className="font-display font-bold text-foreground">{service ? `Need help with ${service.title.toLowerCase()}?` : "Free practice marketing review"}</p>
+                <p className="font-display font-bold text-foreground">{service ? `Need help with ${service.title.toLowerCase()}?` : "Book a practice marketing strategy call"}</p>
                 <p className="mt-1.5 text-sm text-muted-foreground">We&apos;ll audit your website, Google profile and reviews — no obligation.</p>
-                <Link href={service ? `/services/${service.slug}/#enquire` : "/contact/"} className="btn-primary mt-4 w-full !py-2.5">Get a free quote</Link>
+                <Link href={service ? `/services/${service.slug}/#enquire` : "/contact/"} className="btn-primary mt-4 w-full !py-2.5">Book a strategy call</Link>
               </div>
             </div>
           </aside>

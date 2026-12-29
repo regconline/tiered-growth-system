@@ -43,8 +43,8 @@ export const PD_PLANS: PdPlan[] = [
     from: false,
     price: "R799",
     lines: ["50 consultations included", "R45 per extra consultation", "Never more than R3,750/month"],
-    highlight: "FREE trial: 14 days or 10 consultations",
-    cta: "Start my free trial",
+    highlight: "Guided walkthrough on a strategy call",
+    cta: "Book a strategy call",
   },
   {
     key: "practice",
@@ -53,8 +53,8 @@ export const PD_PLANS: PdPlan[] = [
     from: true,
     price: "R2,299",
     lines: ["5 practitioners, up to 50 consultations", "R3,750 for 51–100, then R15 each", "Never more than R6,750/month", "Own domain, website & branding"],
-    highlight: "Free demo",
-    cta: "Book my free demo",
+    highlight: "Guided walkthrough on a strategy call",
+    cta: "Book a strategy call",
   },
 ];
 
@@ -66,8 +66,8 @@ export const PD_TABLE: { label: string; solo: string; practice: string; strong?:
   { label: "Practitioners", solo: "1", practice: "5 included, more on quote" },
   { label: "Staff logins", solo: "1 receptionist", practice: "Unlimited" },
   { label: "Website", solo: "Website & booking page", practice: "Own domain, website & branding" },
-  { label: "Try it first", solo: "Free trial: 14 days or 10 consultations, whichever comes first", practice: "Free demo" },
-  { label: "Setup & training", solo: "Free, no setup fee", practice: "Free, no setup fee" },
+  { label: "See it first", solo: "Guided walkthrough on a strategy call", practice: "Guided walkthrough on a strategy call" },
+  { label: "Setup & training", solo: "Included in the monthly fee", practice: "Included in the monthly fee" },
 ];
 
 export const PD_EXAMPLES = [
@@ -79,7 +79,7 @@ export const PD_CHIPS = [
   "Pay only for consultations done & paid",
   "Cancelled bookings never count",
   "No long contracts",
-  "No setup fees: free setup & training",
+  "Setup & training included in the monthly fee",
 ];
 
 export const PD_FAQ = [
@@ -101,7 +101,7 @@ export const PD_FAQ = [
   },
   {
     q: "Who sets it up and supports us?",
-    a: "RegC Digital sets you up and trains your team for free, and gives local support after you go live.",
+    a: "RegC Digital sets you up and trains your team as part of your monthly fee, and gives local support after you go live.",
   },
 ];
 

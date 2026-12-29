@@ -66,7 +66,7 @@ export default async function DomainPage({ params }: { params: Promise<{ slug: s
         subtitle={domain.heroSubheading}
       >
         <div className="flex flex-col gap-3 sm:flex-row">
-          <a href="#enquire" className="btn-primary !px-7 !py-3.5">Free consultation <ArrowRight className="h-4 w-4" /></a>
+          <a href="#enquire" className="btn-primary !px-7 !py-3.5">Book a strategy call <ArrowRight className="h-4 w-4" /></a>
           <Link href="/services/" className="btn-ghost !px-7 !py-3.5">See our services</Link>
         </div>
       </PageHero>
@@ -149,7 +149,7 @@ export default async function DomainPage({ params }: { params: Promise<{ slug: s
         <div className="container max-w-6xl px-4">
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2">
             <AnimateIn>
-              <span className="section-label">Free consultation</span>
+              <span className="section-label">Strategy call</span>
               <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl text-balance">
                 Ready to grow your {domain.shortName.toLowerCase()} {domain.practiceTerm}?
               </h2>
@@ -162,7 +162,7 @@ export default async function DomainPage({ params }: { params: Promise<{ slug: s
               </div>
             </AnimateIn>
             <AnimateIn delay={100}>
-              <InquiryForm variant="contact" source={`industry-${domain.slug}`} heading="Request a free consultation" />
+              <InquiryForm variant="contact" source={`industry-${domain.slug}`} heading="Book a strategy call" />
             </AnimateIn>
           </div>
         </div>

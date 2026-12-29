@@ -89,9 +89,9 @@ export default function AboutPage() {
         <div className="container max-w-4xl px-4 text-center">
           <AnimateIn>
             <h2 className="font-display text-3xl font-extrabold text-foreground md:text-4xl text-balance">Let&apos;s grow your practice together</h2>
-            <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">Book a free consultation — we&apos;ll review your online presence and suggest a clear next step.</p>
+            <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">Book a strategy call and we&apos;ll review your online presence and suggest a clear next step.</p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-              <Link href="/contact/" className="btn-primary">Book a free consultation <ArrowRight className="h-4 w-4" /></Link>
+              <Link href="/contact/" className="btn-primary">Book a strategy call <ArrowRight className="h-4 w-4" /></Link>
               <Link href="/services/" className="btn-secondary">Explore services</Link>
             </div>
           </AnimateIn>

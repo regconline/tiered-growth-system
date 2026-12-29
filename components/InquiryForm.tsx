@@ -318,7 +318,7 @@ export default function InquiryForm({
       )}
 
       <button type="submit" disabled={status === "submitting"} className="btn-primary mt-6 w-full !py-3.5 text-[15px]">
-        {status === "submitting" ? <><Loader2 className="h-4 w-4 animate-spin" /> Sending…</> : <><Send className="h-4 w-4" /> {isService ? `Send ${service?.title} enquiry` : isQuick ? "Request my free consultation" : "Send enquiry"}</>}
+        {status === "submitting" ? <><Loader2 className="h-4 w-4 animate-spin" /> Sending…</> : <><Send className="h-4 w-4" /> {isService ? `Send ${service?.title} enquiry` : isQuick ? "Book my strategy call" : "Send enquiry"}</>}
       </button>
       <p className="mt-3 text-center text-xs text-muted-foreground">We reply within one business day · No spam, ever.</p>
     </form>

@@ -164,7 +164,7 @@ Engagement signals usually shift within 2–4 weeks. Conversion lift typically s
 
 ---
 
-Want a free audit of your social media account against this checklist? [Send us your handle](/contact/) and we'll send back a one-page report with the top three fixes. Or explore our [social media services](/services/social-media/) if you want a partner to run your social properly.
+Want your social media account checked against this checklist? [Book a strategy call](/contact/) and we'll take you through the top three fixes. Or explore our [social media services](/services/social-media/) if you want a partner to run your social properly.
 
 <!--
 IMAGE SUGGESTIONS

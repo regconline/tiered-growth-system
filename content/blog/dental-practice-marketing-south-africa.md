@@ -101,4 +101,4 @@ It depends on your goals, competition and capacity. Start with the foundations, 
 **How long before dental SEO works?**
 Local profile improvements can show results within weeks; competitive treatment keywords often take three to six months.
 
-We work with dental practices across South Africa. See our [medical and dental marketing page](/domains/medical-dental/) or [book a free consultation](/contact/).
+We work with dental practices across South Africa. See our [medical and dental marketing page](/domains/medical-dental/) or [book a strategy call](/contact/).

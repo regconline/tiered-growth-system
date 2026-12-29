@@ -108,4 +108,4 @@ Ideally both: ads deliver immediate enquiries while SEO builds long-term visibil
 **Can I advertise on medical-aid terms?**
 You can state factual information such as which medical aids you're contracted with, as long as it's accurate and current.
 
-Need help setting up compliant, profitable campaigns? [Book a free consultation](/contact/) and we'll review your options.
+Need help setting up compliant, profitable campaigns? [Book a strategy call](/contact/) and we'll review your options.

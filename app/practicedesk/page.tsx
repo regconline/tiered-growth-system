@@ -12,7 +12,7 @@ import { PD, PD_FEATURES, PD_RULES, PD_PLANS, PD_TABLE, PD_EXAMPLES, PD_CHIPS, P
 export const metadata: Metadata = pageMetadata({
   title: "RegC PracticeDesk — Practice Management & Telemedicine Software",
   description:
-    "Bookings, digital patient files, private video consults, scripts & sick notes and claim-ready invoices in one system for South African doctors. Solo R799/month with a free trial of 14 days or 10 consultations.",
+    "Bookings, digital patient files, private video consults, scripts & sick notes and claim-ready invoices in one system for South African doctors. Solo R799/month.",
   path: PD.path,
 });
 
@@ -45,8 +45,8 @@ export default function PracticeDeskPage() {
         subtitle={<><strong className="text-white">RegC PracticeDesk</strong>: {PD.summary.charAt(0).toLowerCase() + PD.summary.slice(1)}</>}
       >
         <div className="flex flex-wrap gap-3">
-          <a href="#demo" data-pd-plan="practice" className="btn-primary">Book your free demo <ArrowRight className="h-4 w-4" /></a>
-          <a href="#demo" data-pd-plan="solo" className="btn border border-white/25 bg-white/10 text-white hover:bg-white/20">Start your free trial</a>
+          <a href="#demo" data-pd-plan="practice" className="btn-primary">Book a strategy call <ArrowRight className="h-4 w-4" /></a>
+          <a href="#demo" data-pd-plan="solo" className="btn border border-white/25 bg-white/10 text-white hover:bg-white/20">See the Solo plan</a>
         </div>
         <p className="mt-4 text-sm text-white/60">Solo from {PD.fromPrice}/month · No long contracts · Local setup &amp; support</p>
       </PageHero>

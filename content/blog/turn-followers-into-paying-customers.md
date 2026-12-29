@@ -210,7 +210,7 @@ Conversion first, every time. A 1,000-follower account converting at 5% beats a 
 
 ---
 
-Want a free audit of your current social-to-sale system to find where you're leaking conversions? [Book a free review](/contact/) and we'll map your funnel and identify the top three fixes.
+Want to find where your social-to-sale system is leaking conversions? [Book a strategy call](/contact/) and we'll map your funnel and identify the top three fixes.
 
 <!--
 IMAGE SUGGESTIONS

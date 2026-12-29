@@ -159,7 +159,7 @@ export default function Navbar() {
           <div className="flex items-center gap-2">
             <ThemeToggle />
             <Link href="/contact/" className="btn-primary hidden whitespace-nowrap !py-2.5 sm:inline-flex">
-              Free consultation <ArrowRight className="h-4 w-4" />
+              Book a strategy call <ArrowRight className="h-4 w-4" />
             </Link>
             <button
               type="button"
@@ -235,7 +235,7 @@ export default function Navbar() {
             ))}
           </ul>
           <div className="mt-6 grid gap-3 border-t pt-6">
-            <Link href="/contact/" className="btn-primary w-full">Book a free consultation <ArrowRight className="h-4 w-4" /></Link>
+            <Link href="/contact/" className="btn-primary w-full">Book a strategy call <ArrowRight className="h-4 w-4" /></Link>
             <a href={`tel:${SITE.phoneIntl}`} className="btn-secondary w-full"><Phone className="h-4 w-4" /> {SITE.phone}</a>
           </div>
         </div>

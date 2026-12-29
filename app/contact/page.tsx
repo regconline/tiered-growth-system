@@ -8,9 +8,9 @@ import JsonLd from "@/components/JsonLd";
 import { WhatsAppIcon } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Us — Book a Free Consultation",
+  title: "Contact Us — Book a Strategy Call",
   description:
-    "Contact REGC Digital for a free healthcare marketing consultation. WhatsApp or call 064 082 6855, email info@regcdigital.co.za, or send an enquiry — we reply within one business day.",
+    "Contact REGC Digital to book a healthcare marketing strategy call. WhatsApp or call 064 082 6855, email info@regcdigital.co.za, or send an enquiry — we reply within one business day.",
   path: "/contact/",
 });
 
@@ -28,7 +28,7 @@ export default function ContactPage() {
         crumbs={[{ name: "Home", path: "/" }, { name: "Contact", path: "/contact/" }]}
         eyebrow="Contact"
         title={<>Let&apos;s talk about <span className="text-gradient-hero">your practice</span></>}
-        subtitle="Book a free, no-obligation consultation. Send an enquiry below or reach us directly — we respond within one business day."
+        subtitle="Book a strategy call. Send an enquiry below or reach us directly — we respond within one business day."
       />
       <section className="py-16 md:py-24">
         <div className="container grid max-w-6xl grid-cols-1 gap-8 px-4 lg:grid-cols-[1.5fr_1fr]">

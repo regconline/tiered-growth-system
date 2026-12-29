@@ -278,7 +278,7 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
 
           {guides.length > 0 && (
             <div className="mb-12">
-              <h2 className="font-display text-xl md:text-2xl font-bold text-foreground mb-4">Free guides for {loc.name} practices</h2>
+              <h2 className="font-display text-xl md:text-2xl font-bold text-foreground mb-4">Guides for {loc.name} practices</h2>
               <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
                 {guides.map((g) => (
                   <Link key={g.slug} href={`/blog/${g.slug}/`} className="card card-hover group block p-5">
@@ -309,9 +309,9 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
       <section className="hero-gradient py-20">
         <div className="container max-w-3xl mx-auto px-4 text-center">
           <h2 className="font-display text-2xl md:text-3xl font-bold mb-4">Grow your {loc.name} practice with REGC Digital</h2>
-          <p className="text-primary-foreground/85 mb-6">Book a free, no-obligation consultation tailored to {loc.name}'s patient market.</p>
+          <p className="text-primary-foreground/85 mb-6">Book a strategy call tailored to {loc.name}'s patient market.</p>
           <Link href="/contact/" className="btn-primary">
-            Book a free consultation <ArrowRight className="w-4 h-4" />
+            Book a strategy call <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
       </section>

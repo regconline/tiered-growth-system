@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "Do I have to sign a long-term contract?",
-    a: "No. Monthly services are month-to-month with no lock-in. Once-off projects such as websites and branding are quoted upfront with a fixed scope.",
+    a: "Practice Essentials, Practice Growth and our other monthly services are month-to-month with no lock-in. Practice Premium is a 12-month plan because it includes a new website and a brand refresh. Once-off projects such as websites and branding are quoted upfront with a fixed scope.",
   },
   {
     q: "How much does a medical practice website cost?",
@@ -60,7 +60,7 @@ const stats = [
 ];
 
 const steps = [
-  { icon: Compass, title: "Discover", text: "A free consultation and audit of your website, Google profile, reviews and competitors." },
+  { icon: Compass, title: "Discover", text: "A strategy call and a review of your website, Google profile, reviews and competitors." },
   { icon: PenTool, title: "Plan & design", text: "A clear, compliant plan matched to your speciality, area and budget — no jargon." },
   { icon: Rocket, title: "Launch", text: "We build, write and launch — website, campaigns and profiles — fast and properly." },
   { icon: LineChart, title: "Grow", text: "Monthly reporting on enquiries and bookings, and continuous improvement." },
@@ -115,7 +115,7 @@ export default function HomePage() {
               </p>
               <div className="enter enter-4 mt-9 flex flex-col gap-3 sm:flex-row">
                 <Link href="/contact/" className="btn-primary !px-7 !py-3.5 text-[15px]">
-                  Book a free consultation <ArrowRight className="h-4 w-4" />
+                  Book a strategy call <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link href="/services/" className="btn-ghost !px-7 !py-3.5 text-[15px]">Explore services</Link>
               </div>
@@ -238,7 +238,7 @@ export default function HomePage() {
           <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
             <span className="section-label">Monthly packages</span>
             <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">One monthly package. Everything handled.</h2>
-            <p className="mt-4 text-lg text-muted-foreground">Website care, social media, ads, articles and reviews in one simple monthly fee.</p>
+            <p className="mt-4 text-lg text-muted-foreground">Get found, get booked, then lead your area. One monthly management fee, with your ad spend paid directly to Meta and Google.</p>
           </AnimateIn>
           <PracticePackages />
         </div>
@@ -427,10 +427,10 @@ export default function HomePage() {
         <div className="container relative max-w-6xl px-4">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
             <AnimateIn className="text-center lg:text-left">
-              <span className="hero-label">Free consultation</span>
+              <span className="hero-label">Strategy call</span>
               <h2 className="mt-5 font-display text-3xl font-extrabold text-white md:text-5xl md:leading-tight text-balance">Ready to grow your practice?</h2>
               <p className="mt-5 text-lg leading-relaxed text-white/75">
-                Book a free, no-obligation consultation. We&apos;ll review your website, Google profile and reviews, then recommend a clear next step — no pressure.
+                Book a strategy call. We&apos;ll review your website, Google profile and reviews, then recommend a clear next step.
               </p>
               <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row lg:justify-start justify-center">
                 <a href={`tel:${SITE.phoneIntl}`} className="btn-ghost"><Phone className="h-4 w-4" /> {SITE.phone}</a>
@@ -438,7 +438,7 @@ export default function HomePage() {
               </div>
             </AnimateIn>
             <AnimateIn delay={120}>
-              <InquiryForm variant="quick" source="homepage-cta" heading="Request your free consultation" subheading="Takes less than a minute." />
+              <InquiryForm variant="quick" source="homepage-cta" heading="Book a strategy call" subheading="Takes less than a minute." />
             </AnimateIn>
           </div>
         </div>

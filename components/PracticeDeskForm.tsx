@@ -11,8 +11,8 @@ const ReCAPTCHA = dynamic(() => import("react-google-recaptcha"), { ssr: false }
 const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "";
 
 export const PD_PLAN_OPTIONS = [
-  "Solo — free trial (14 days or 10 consultations)",
-  "Practice — free demo",
+  "Solo — strategy call",
+  "Practice — strategy call",
   "Group — 20+ practitioners or several sites",
   "Not sure — please advise",
 ];
@@ -112,7 +112,7 @@ export default function PracticeDeskForm({ className = "" }: { className?: strin
         </div>
         <h3 className="font-display text-2xl font-bold text-foreground">Thank you, {f.name.split(" ")[0] || "we've got it"}!</h3>
         <p className="mx-auto mt-2 max-w-md text-muted-foreground">
-          Your PracticeDesk {f.plan.startsWith("Solo") ? "free trial" : "demo"} request has been received. We&apos;ll contact you within one business day to set it up.
+          Your PracticeDesk strategy call request has been received. We&apos;ll contact you within one business day to set it up.
         </p>
         <a href={SITE.whatsappUrl} target="_blank" rel="noopener noreferrer" className="btn mt-6 border border-[#25D366]/40 bg-[#25D366]/10 text-foreground hover:bg-[#25D366]/20">
           <WhatsAppIcon className="h-5 w-5 text-[#25D366]" /> Need it faster? WhatsApp us
@@ -125,7 +125,7 @@ export default function PracticeDeskForm({ className = "" }: { className?: strin
   return (
     <form onSubmit={onSubmit} className={`card relative p-6 md:p-8 ${className}`}>
       <div className="mb-6">
-        <h3 className="font-display text-xl font-bold text-foreground md:text-2xl">Book your free PracticeDesk demo</h3>
+        <h3 className="font-display text-xl font-bold text-foreground md:text-2xl">Book a PracticeDesk strategy call</h3>
         <p className="mt-1.5 text-sm text-muted-foreground">Tell us about your practice and we&apos;ll show you PracticeDesk set up for the way you work.</p>
       </div>
 
@@ -215,7 +215,7 @@ export default function PracticeDeskForm({ className = "" }: { className?: strin
       )}
 
       <button type="submit" disabled={status === "submitting"} className="btn-primary mt-6 w-full !py-3.5 text-[15px]">
-        {status === "submitting" ? <><Loader2 className="h-4 w-4 animate-spin" /> Sending…</> : <><Send className="h-4 w-4" /> Book my free demo</>}
+        {status === "submitting" ? <><Loader2 className="h-4 w-4 animate-spin" /> Sending…</> : <><Send className="h-4 w-4" /> Book my strategy call</>}
       </button>
       <p className="mt-3 text-center text-xs text-muted-foreground">We reply within one business day · Setup, training &amp; local support by RegC Digital.</p>
     </form>
