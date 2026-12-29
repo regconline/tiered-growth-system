@@ -206,7 +206,7 @@ First meaningful traction at 90 days. Real compounding effect at 6–12 months. 
 
 ---
 
-Want a 90-day content calendar built specifically for your business and your audience? [Book a free strategy session](/contact/) and we'll map it out with you. Or explore our [content marketing services](/services/content-marketing/) to see how we plan and produce content for South African brands.
+Want a 90-day content calendar built specifically for your business and your audience? [Book a strategy session](/contact/) and we'll map it out with you. Or explore our [content marketing services](/services/content-marketing/) to see how we plan and produce content for South African brands.
 
 <!--
 IMAGE SUGGESTIONS

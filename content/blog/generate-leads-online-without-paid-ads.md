@@ -262,7 +262,7 @@ Inconsistency. Three months of effort then quitting. Organic compounds — quitt
 
 ---
 
-Want a custom organic lead generation roadmap for your business? [Book a free strategy session](/contact/) and we'll plan the right combination of channels for your industry. Or explore our [services](/services/) to see how we work with South African brands to build sustainable lead engines.
+Want a custom organic lead generation roadmap for your business? [Book a strategy session](/contact/) and we'll plan the right combination of channels for your industry. Or explore our [services](/services/) to see how we work with South African brands to build sustainable lead engines.
 
 <!--
 IMAGE SUGGESTIONS

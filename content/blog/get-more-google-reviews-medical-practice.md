@@ -81,4 +81,4 @@ Republishing reviews as promotional testimonials is a grey area under healthcare
 Flag it to Google with an explanation, then post a brief, neutral reply such as: "We have no record of this interaction. Please contact the practice so we can understand your concern."
 
 **Can you automate review requests?**
-Yes. Review requests can be automated through your booking system or WhatsApp. Our [reputation management service](/services/reputation-management/) sets this up for you.
+Yes. Review requests can be automated through your booking system or WhatsApp. We can set this up as part of our [social media management service](/services/social-media/).

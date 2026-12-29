@@ -211,7 +211,7 @@ Both work. Company brands transfer; personal brands feel more authentic. For B2B
 
 ---
 
-Want help building a real authority position in your industry? [Book a free strategy session](/contact/) and we'll map out a 12-month authority plan for your business. Or explore our [content marketing services](/services/content-marketing/) to see how we work with South African brands to become the recognised voices in their niche.
+Want help building a real authority position in your industry? [Book a strategy session](/contact/) and we'll map out a 12-month authority plan for your business. Or explore our [content marketing services](/services/content-marketing/) to see how we work with South African brands to become the recognised voices in their niche.
 
 <!--
 IMAGE SUGGESTIONS

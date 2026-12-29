@@ -31,13 +31,13 @@ export default function ServicesPage() {
         <div className="container max-w-6xl px-4">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {serviceDetails.map((s, i) => {
-              const from = s.tiers[0]?.price.split("–")[0].trim();
+              const from = s.tiers.length === 1 ? s.tiers[0]?.price : s.tiers[0]?.price.split("–")[0].trim();
               return (
                 <AnimateIn key={s.slug} delay={(i % 2) * 80} className="h-full">
                   <Link href={`/services/${s.slug}/`} className="card card-hover group flex h-full flex-col p-7">
                     <div className="flex items-start justify-between gap-4">
                       <span className="icon-tile h-12 w-12 text-secondary transition-transform group-hover:scale-110"><ServiceIcon slug={s.slug} className="h-6 w-6" /></span>
-                      {from && <span className="chip">From {from}</span>}
+                      {from && <span className="chip">{s.tiers.length === 1 ? from : `From ${from}`}</span>}
                     </div>
                     <h2 className="mt-5 font-display text-xl font-bold text-foreground group-hover:text-secondary transition-colors">{s.title}</h2>
                     <p className="mt-2 text-muted-foreground">{s.tagline}</p>

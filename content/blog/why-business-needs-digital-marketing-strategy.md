@@ -200,7 +200,7 @@ Detailed enough to make decisions clearly. Not so detailed that no one ever read
 
 ---
 
-Want help building a digital marketing strategy for your business? [Book a free strategy session](/contact/) and we'll work through the framework with you. Or explore our [strategic services](/services/) to see how we partner with South African SMEs on marketing strategy.
+Want help building a digital marketing strategy for your business? [Book a strategy session](/contact/) and we'll work through the framework with you. Or explore our [strategic services](/services/) to see how we partner with South African SMEs on marketing strategy.
 
 <!--
 IMAGE SUGGESTIONS

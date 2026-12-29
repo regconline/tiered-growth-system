@@ -64,7 +64,7 @@ Clear H2/H3 headings every 2–3 paragraphs. Bullet lists. Pull quotes. Bold for
 Every post links to 3–5 related pages on your site — service pages, related posts, contact page. This distributes authority and helps Google understand your topic clusters.
 
 ### 5. Includes a relevant CTA
-Each post earns the right to ask for an action. Not a desperate "BUY NOW" — a contextual offer matching the post's topic. Read about local SEO? Download our local SEO checklist. Read about pricing? Book a free quote.
+Each post earns the right to ask for an action. Not a desperate "BUY NOW" — a contextual offer matching the post's topic. Read about local SEO? Download our local SEO checklist. Read about pricing? Book a strategy call.
 
 ## Topics that actually drive South African business results
 
@@ -167,7 +167,7 @@ AI as a research and structuring tool, yes. AI as the entire writer, no. Pure AI
 
 ---
 
-Want a 12-month blog content plan tailored to your business and market? [Book a free strategy session](/contact/) and we'll map out the topics most likely to drive traffic and leads. Or explore our [content marketing services](/services/content-marketing/) to see how we run blog programmes for South African businesses.
+Want a 12-month blog content plan tailored to your business and market? [Book a strategy session](/contact/) and we'll map out the topics most likely to drive traffic and leads. Or explore our [content marketing services](/services/content-marketing/) to see how we run blog programmes for South African businesses.
 
 <!--
 IMAGE SUGGESTIONS

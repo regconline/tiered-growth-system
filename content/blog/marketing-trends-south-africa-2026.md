@@ -191,7 +191,7 @@ First-party data capture. Building your email/WhatsApp lists is the single highe
 
 ---
 
-Want help mapping which trends actually matter for your business? [Book a free strategy session](/contact/) and we'll cut through the noise. Or explore our [services](/services/) to see how we partner with South African brands on focused, modern marketing.
+Want help mapping which trends actually matter for your business? [Book a strategy session](/contact/) and we'll cut through the noise. Or explore our [services](/services/) to see how we partner with South African brands on focused, modern marketing.
 
 <!--
 IMAGE SUGGESTIONS

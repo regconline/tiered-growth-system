@@ -19,8 +19,6 @@ export const SERVICE_OPTIONS = [
   "RegC PracticeDesk (practice software)",
   "Website Services",
   "Social Media Management",
-  "Content Marketing",
-  "Reputation Management",
   "Branding",
   "Complete digital partnership",
   "Not sure — please advise",

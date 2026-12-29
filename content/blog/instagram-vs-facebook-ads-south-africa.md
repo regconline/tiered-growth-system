@@ -182,7 +182,7 @@ Every 14 days is a good rhythm. Creative fatigue is real — costs rise and CTR 
 
 ---
 
-Not sure how to structure your Meta ads for the best mix of Facebook and Instagram performance? [Request a free Meta ads audit](/contact/) — we'll review your account and show you what's working, what's leaking budget, and where the next opportunity is. Or explore our [paid social services](/services/social-media/) to see how we run campaigns for South African brands.
+Not sure how to structure your Meta ads for the best mix of Facebook and Instagram performance? [Request a Meta ads audit](/contact/) — we'll review your account and show you what's working, what's leaking budget, and where the next opportunity is. Or explore our [paid social services](/services/social-media/) to see how we run campaigns for South African brands.
 
 <!--
 IMAGE SUGGESTIONS

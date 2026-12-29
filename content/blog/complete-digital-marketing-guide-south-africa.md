@@ -240,7 +240,7 @@ Hybrid usually wins. In-house team for content production, customer communicatio
 
 ---
 
-Want a tailored 12-month digital marketing plan for your business? [Book a free strategy session](/contact/) and we'll build a roadmap with you. Or explore our [full service offering](/services/) to see how we partner with South African SMEs across every channel that matters.
+Want a tailored 12-month digital marketing plan for your business? [Book a strategy session](/contact/) and we'll build a roadmap with you. Or explore our [full service offering](/services/) to see how we partner with South African SMEs across every channel that matters.
 
 <!--
 IMAGE SUGGESTIONS

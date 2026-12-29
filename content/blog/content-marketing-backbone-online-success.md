@@ -172,7 +172,7 @@ For almost every industry, yes — if your customers research before they buy. T
 
 ---
 
-Ready to make content the backbone of your business growth? [Book a free strategy session](/contact/) and we'll map out a 12-month content programme tailored to your business and market. Or explore our [content marketing services](/services/content-marketing/) to see how we plan, produce, and distribute content for South African brands.
+Ready to make content the backbone of your business growth? [Book a strategy session](/contact/) and we'll map out a 12-month content programme tailored to your business and market. Or explore our [content marketing services](/services/content-marketing/) to see how we plan, produce, and distribute content for South African brands.
 
 <!--
 IMAGE SUGGESTIONS

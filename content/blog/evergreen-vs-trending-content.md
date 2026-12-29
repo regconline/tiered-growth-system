@@ -216,7 +216,7 @@ Evergreen, in cumulative terms over years. But trending often delivers higher pe
 
 ---
 
-Need help mapping out the right mix of evergreen and trending content for your business? [Book a free content strategy session](/contact/) and we'll plan the next quarter with you. Or explore our [content marketing services](/services/content-marketing/) to see how we balance evergreen depth and timely moments for South African brands.
+Need help mapping out the right mix of evergreen and trending content for your business? [Book a content strategy session](/contact/) and we'll plan the next quarter with you. Or explore our [content marketing services](/services/content-marketing/) to see how we balance evergreen depth and timely moments for South African brands.
 
 <!--
 IMAGE SUGGESTIONS

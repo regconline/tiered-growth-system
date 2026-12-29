@@ -17,7 +17,7 @@ export const serviceExtras: Record<string, ServiceExtra> = {
   "website-services": {
     metaTitle: "Medical Website Design South Africa — Doctor & Dental Websites",
     metaDescription:
-      "Fast, mobile-first websites for South African doctors, dentists and clinics. Online booking, WhatsApp chat and secure enquiry forms. Packages from R6,500.",
+      "Fast, mobile-first websites for South African doctors, dentists and clinics. Online booking, WhatsApp chat and secure enquiry forms. One all-in price of R6,500, hosting included.",
     keywords: ["medical website design South Africa", "doctor website design", "dental website design", "healthcare web design", "website for medical practice"],
     idealFor: [
       "New practices that need a professional online presence fast",
@@ -31,18 +31,18 @@ export const serviceExtras: Record<string, ServiceExtra> = {
       { title: "Found on Google", text: "Search-friendly structure, schema and service pages from day one." },
     ],
     faqs: [
-      { q: "How long does a practice website take to build?", a: "A Starter Website typically launches in 1–2 weeks once we have your content. Growth and Patient Engine websites usually take 3–6 weeks depending on pages, booking features and integrations." },
-      { q: "Do I own my website?", a: "Yes. Once the project is paid in full, the website, content and domain are yours. We can host and maintain it for you, or hand it over." },
+      { q: "How long does a practice website take to build?", a: "Your website typically launches in 1–2 weeks once we have your content." },
+      { q: "Do I own my website?", a: "Yes. Once the project is paid in full, the website, content and domain are yours. Hosting, SSL and your .co.za domain are included for the first 12 months." },
       { q: "Can you write the content for me?", a: "Yes. We write compliant, patient-friendly copy for every page — you simply review and approve it. We avoid superlatives, guarantees and anything that breaches HPCSA advertising rules." },
       { q: "Will my website work with online booking?", a: "Yes. We can add a request-based booking form, WhatsApp booking, or integrate the booking tool you already use." },
     ],
     relatedPosts: ["healthcare-website-must-haves", "fast-website-doubles-sales", "custom-vs-template-website-south-africa"],
-    related: ["social-media", "branding", "content-marketing"],
+    related: ["social-media", "branding"],
   },
   "social-media": {
     metaTitle: "Social Media Management for Medical Practices South Africa",
     metaDescription:
-      "Professional, HPCSA-aligned social media for doctors, dentists and clinics. Content creation, scheduling and community management on Facebook, Instagram and TikTok.",
+      "Professional, HPCSA-aligned social media for doctors, dentists and clinics. Facebook, Instagram and Google Business Profile set up, branded and launched for a once-off R4,500.",
     keywords: ["social media for doctors", "healthcare social media management", "medical practice Instagram", "dental social media marketing South Africa"],
     idealFor: [
       "Practices posting inconsistently or not at all",
@@ -51,69 +51,19 @@ export const serviceExtras: Record<string, ServiceExtra> = {
       "Doctors who don't have time to create content",
     ],
     outcomes: [
-      { title: "Consistent presence", text: "A planned monthly calendar of professional, on-brand posts." },
+      { title: "Professional presence", text: "Profiles set up and branded, with a month of on-brand posts." },
       { title: "Patient trust", text: "Educational content that shows your expertise and personality." },
       { title: "Compliant by design", text: "No testimonials, before-and-afters or claims that breach council rules." },
     ],
     faqs: [
-      { q: "Why is there an ad budget on top of the management fee?", a: "Every social media package includes paid ads, so your posts reach new patients in your area and not only existing followers. The ad budget is 50% of the monthly management fee and goes directly into running your ads. For example, a R3,000 management fee plus a R1,500 ad budget comes to R4,500 per month." },
+      { q: "Does the R4,500 include advertising?", a: "No. R4,500 is RegC Digital's once-off fee for setting up and launching your Facebook, Instagram and Google Business Profile. Your ad spend is paid by you, directly to Meta from your own ad account, so you always see exactly what is spent." },
       { q: "Which platforms should my practice be on?", a: "For most South African practices, Facebook and Instagram deliver the best reach. TikTok works well for practices that are comfortable on video. We recommend platforms based on your patient demographic." },
       { q: "Can you post before-and-after photos or patient testimonials?", a: "Generally no. HPCSA rules restrict testimonials and before-and-after imagery used to promote services. We create educational and practice-culture content that builds trust compliantly." },
-      { q: "Do I need to approve posts?", a: "Yes. You receive the monthly content calendar for approval before anything is published." },
-      { q: "Do you reply to comments and messages?", a: "On our Engagement and Authority packages, we manage comments and route booking enquiries to your team — we never give medical advice on your behalf." },
+      { q: "Do I need to approve posts?", a: "Yes. You approve your launch posts before anything is published." },
+      { q: "Do you reply to comments and messages?", a: "Yes, for your launch month we handle comments and pass booking enquiries to your team. We never give medical advice on your behalf. For ongoing management every month, see our monthly practice packages." },
     ],
     relatedPosts: ["healthcare-social-media-content-ideas", "instagram-vs-facebook-ads-south-africa", "biggest-social-media-mistakes-businesses"],
-    related: ["content-marketing", "branding", "reputation-management"],
-  },
-  "content-marketing": {
-    metaTitle: "Healthcare Content Marketing & Medical Blog Writing",
-    metaDescription:
-      "Blog posts and patient education articles for South African practices. Medically careful, compliant and written to rank on Google. From R3,000/month.",
-    keywords: ["healthcare content marketing", "medical blog writing", "patient education content", "SEO content for doctors"],
-    idealFor: [
-      "Practices that want to rank for symptom and treatment searches",
-      "Specialists who want to demonstrate expertise",
-      "Practices with a website but very little traffic",
-      "Clinics launching new services",
-    ],
-    outcomes: [
-      { title: "Search traffic", text: "Articles targeted at the exact questions patients type into Google." },
-      { title: "Authority", text: "Content that positions you as the trusted local expert." },
-      { title: "Shareable assets", text: "Articles that fuel your social media and newsletters." },
-    ],
-    faqs: [
-      { q: "Who writes the content?", a: "Our healthcare copywriters research and draft each article; you or your clinical team review it for accuracy before publishing." },
-      { q: "How many blog posts does a practice need?", a: "Two quality posts a month is a solid start. Competitive specialities benefit from four or more, supported by internal linking." },
-      { q: "Is the content original?", a: "Yes. Every piece is written for your practice and checked for originality — no spun or copied content." },
-      { q: "Can content be repurposed for social media?", a: "Absolutely. We can turn each article into social posts, carousels or short video scripts." },
-    ],
-    relatedPosts: ["content-marketing-backbone-online-success", "blogging-drives-traffic-and-sales", "evergreen-vs-trending-content"],
-    related: ["social-media", "website-services", "branding"],
-  },
-  "reputation-management": {
-    metaTitle: "Online Reputation Management South Africa for Practices",
-    metaDescription:
-      "Online reputation management for South African medical practices in Johannesburg, Randburg, Cape Town and beyond: more genuine Google reviews and professional replies. From R1,500/month.",
-    keywords: ["Google reviews for doctors", "medical reputation management", "online reviews dental practice", "review management South Africa"],
-    idealFor: [
-      "Practices with few or outdated Google reviews",
-      "Practices dealing with an unfair negative review",
-      "Multi-doctor clinics that need consistent responses",
-      "Anyone whose competitors out-rate them on Google",
-    ],
-    outcomes: [
-      { title: "More genuine reviews", text: "A simple, ethical system that asks happy patients to share feedback." },
-      { title: "Professional responses", text: "Replies that protect patient confidentiality and your reputation." },
-      { title: "Early warning", text: "Monitoring so you hear about problems before they escalate." },
-    ],
-    faqs: [
-      { q: "Can you remove negative reviews?", a: "We can't delete genuine reviews, but we can report reviews that break Google's policies and craft calm, confidential responses that show prospective patients how you handle concerns." },
-      { q: "Is asking patients for reviews allowed?", a: "Asking for honest feedback is fine. Offering incentives, writing reviews on patients' behalf or selectively soliciting only positive reviews is not — and we never do it." },
-      { q: "How do you respond without breaching confidentiality?", a: "Responses never confirm that someone is a patient or discuss their care. We use approved, empathetic templates that move the conversation offline." },
-      { q: "How quickly will my rating improve?", a: "Most practices see a steady flow of new reviews within the first month of implementing a review request system." },
-    ],
-    relatedPosts: ["get-more-google-reviews-medical-practice", "how-patients-choose-a-doctor-online", "turn-followers-into-paying-customers"],
-    related: ["social-media", "website-services", "content-marketing"],
+    related: ["website-services", "branding"],
   },
   branding: {
     metaTitle: "Healthcare Branding & Logo Design for Medical Practices",
@@ -138,6 +88,6 @@ export const serviceExtras: Record<string, ServiceExtra> = {
       { q: "Do I own the copyright?", a: "Yes. On final payment, full ownership of your brand assets transfers to you." },
     ],
     relatedPosts: ["marketing-new-medical-practice-launch", "dental-practice-marketing-south-africa"],
-    related: ["website-services", "social-media", "content-marketing"],
+    related: ["website-services", "social-media"],
   },
 };

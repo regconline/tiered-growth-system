@@ -179,7 +179,7 @@ Far fewer than you think. We've seen 1,200-follower accounts driving R80,000+/mo
 
 ---
 
-Want a 90-day social media plan tailored to your business and market? [Request a free strategy session](/contact/) — we'll show you exactly what to post, where, and how. Or explore our [social media management services](/services/social-media/) to see how we run programmes for South African brands.
+Want a 90-day social media plan tailored to your business and market? [Request a strategy session](/contact/) — we'll show you exactly what to post, where, and how. Or explore our [social media management services](/services/social-media/) to see how we run programmes for South African brands.
 
 <!--
 IMAGE SUGGESTIONS

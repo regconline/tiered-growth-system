@@ -44,6 +44,9 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Retired services (Dec 2026)
+      { source: '/services/content-marketing/:path*', destination: '/services/', permanent: true },
+      { source: '/services/reputation-management/:path*', destination: '/services/', permanent: true },
       // Canonical domain — force www on the apex (301 permanent, not 307)
       {
         source: '/:path*',

@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     q: "How much does a medical practice website cost?",
-    a: "Our Starter Website begins at R6,500, our Growth Website from R12,000, and our Patient Engine Website from R25,000, depending on pages, booking features and integrations. Every package is mobile-first, fast and built for local search.",
+    a: "One all-in price of R6,500 for a complete medical website: up to 5 pages, copy written for you, online booking form, WhatsApp chat and Google Maps, with hosting, SSL and your .co.za domain included for the first 12 months.",
   },
   {
     q: "Which areas do you serve?",

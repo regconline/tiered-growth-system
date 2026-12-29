@@ -146,8 +146,8 @@ export const CATEGORY_SERVICE: Record<string, string> = {
   "Google Ads": "social-media",
   "Website Development": "website-services",
   "Social Media": "social-media",
-  "Content Marketing": "content-marketing",
-  Reputation: "reputation-management",
+  "Content Marketing": "website-services",
+  Reputation: "social-media",
   "Digital Marketing": "website-services",
 };
 

@@ -282,7 +282,7 @@ Hybrid usually wins. Outsource technical work (website, SEO foundations) and do 
 
 ---
 
-Want a custom 90-day plan for your specific business? [Book a free strategy session](/contact/) and we'll map out what to do and in what order. Or explore our [services](/services/) to see how we partner with South African businesses building from scratch.
+Want a custom 90-day plan for your specific business? [Book a strategy session](/contact/) and we'll map out what to do and in what order. Or explore our [services](/services/) to see how we partner with South African businesses building from scratch.
 
 <!--
 IMAGE SUGGESTIONS

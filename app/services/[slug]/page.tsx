@@ -195,17 +195,6 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">Transparent pricing in rand</h2>
             <p className="mt-4 text-muted-foreground">{service.tiers.length === 1 ? "One clear price for everything your practice needs. No hidden extras." : "Three clear options to match your stage and budget. Final quotes depend on scope — no hidden extras."}</p>
           </AnimateIn>
-          {service.slug === "social-media" && (
-            <AnimateIn className="mx-auto mb-10 max-w-3xl rounded-2xl border border-secondary/30 bg-card p-5 text-center md:p-6">
-              <p className="font-display text-base font-bold text-foreground md:text-lg">Every package includes paid ads</p>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                The ad budget is 50% of your monthly management fee and goes straight into Facebook and Instagram ads that put your practice in front of new patients nearby.
-              </p>
-              <p className="mt-4 inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-full bg-muted px-4 py-2 text-sm font-semibold text-foreground">
-                <span>R3,000 management</span><span className="text-secondary">+</span><span>R1,500 ad budget</span><span className="text-secondary">=</span><span>R4,500/month</span>
-              </p>
-            </AnimateIn>
-          )}
           <div className={`grid grid-cols-1 items-stretch gap-6 ${service.tiers.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-3"}`}>
             {service.tiers.map((t, i) => (
               <AnimateIn key={t.tier} delay={i * 90} className="h-full">
@@ -215,8 +204,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
           <p className="mt-8 text-center text-xs text-muted-foreground">
             {service.slug === "social-media"
-              ? "Package prices include the 50% ad budget. Prices exclude VAT where applicable."
-              : "Prices exclude VAT where applicable and third-party costs such as ad spend, domains or paid software."}
+              ? "R4,500 is RegC Digital's once-off fee. Ad spend is paid by you, directly to Meta. Prices exclude VAT where applicable."
+              : service.slug === "website-services"
+              ? "One all-in price. Hosting, SSL and your .co.za domain are included for the first 12 months. Prices exclude VAT where applicable."
+              : "Prices exclude VAT where applicable."}
           </p>
         </div>
       </section>

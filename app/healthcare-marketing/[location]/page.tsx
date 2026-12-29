@@ -93,7 +93,7 @@ export default async function LocationPage({ params }: { params: Promise<{ locat
         "Healthcare Website Design",
         "Patient Acquisition",
         "Google Ads for Doctors",
-        "Healthcare Content Marketing",
+        "Healthcare Social Media Management",
       ],
       address: { "@type": "PostalAddress", addressRegion: loc.region, addressCountry: "ZA" },
     },
