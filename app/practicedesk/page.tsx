@@ -5,6 +5,8 @@ import PageHero from "@/components/PageHero";
 import AnimateIn from "@/components/AnimateIn";
 import JsonLd from "@/components/JsonLd";
 import PracticeDeskForm from "@/components/PracticeDeskForm";
+import HowToStart from "@/components/HowToStart";
+import { HOW_TO_START } from "@/data/howToStart";
 import { pageMetadata, faqSchema } from "@/lib/seo";
 import { SITE } from "@/data/site";
 import { PD, PD_FEATURES, PD_RULES, PD_PLANS, PD_TABLE, PD_EXAMPLES, PD_CHIPS, PD_FAQ, PD_FINE_PRINT } from "@/data/practicedesk";
@@ -50,6 +52,25 @@ export default function PracticeDeskPage() {
         </div>
         <p className="mt-4 text-sm text-white/60">Solo from {PD.fromPrice}/month · No long contracts · Local setup &amp; support</p>
       </PageHero>
+
+      {/* Who it's for */}
+      <section className="pt-16 md:pt-20">
+        <div className="container max-w-6xl px-4">
+          <span className="section-label">Who it&apos;s for</span>
+          <ul className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+            {[
+              "Solo doctors who want bookings, files and invoices in one place",
+              "Practices with reception staff and more than one practitioner",
+              "Practices that want to offer private video consultations",
+            ].map((t) => (
+              <li key={t} className="card flex items-start gap-3 p-5">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-secondary" />
+                <span className="text-foreground/85">{t}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       {/* Features */}
       <section className="py-16 md:py-24">
@@ -172,6 +193,10 @@ export default function PracticeDeskPage() {
           <p className="mx-auto mt-3 max-w-3xl text-center text-xs text-muted-foreground">{PD_FINE_PRINT}</p>
         </div>
       </section>
+
+      <div className="section-tint">
+        <HowToStart steps={HOW_TO_START.practicedesk} ctaHref="#demo" />
+      </div>
 
       {/* FAQ + demo form */}
       <section id="demo" className="scroll-mt-24 py-16 md:py-24">

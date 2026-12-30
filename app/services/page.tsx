@@ -12,7 +12,7 @@ import { ServiceIcon } from "@/components/ServiceIcon";
 export const metadata: Metadata = pageMetadata({
   title: "Healthcare Marketing Services & Pricing",
   description:
-    "Medical websites, social media management, content marketing, reputation management and branding for South African practices — with transparent rand pricing.",
+    "Medical websites, social media management, branding, monthly practice packages and PracticeDesk for South African practices, each at one fixed price in rand.",
   path: "/services/",
 });
 
@@ -73,7 +73,7 @@ export default function ServicesPage() {
               <h2 className="font-display text-2xl font-bold text-foreground">Not sure where to start?</h2>
               <p className="mt-1 text-muted-foreground">Book a strategy call and we&apos;ll recommend the right mix for your practice and budget.</p>
             </div>
-            <Link href="/contact/" className="btn-primary shrink-0">Get a recommendation <ArrowRight className="h-4 w-4" /></Link>
+            <Link href="/contact/" className="btn-primary shrink-0">Book a strategy call <ArrowRight className="h-4 w-4" /></Link>
           </AnimateIn>
                 </div>
       </section>

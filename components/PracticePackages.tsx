@@ -19,7 +19,8 @@ export default function PracticePackages() {
                 priceNote={note}
                 includes={p.includes}
                 result={p.result}
-                ctaHref={`/contact/?service=${encodeURIComponent(`${p.name} package`)}`}
+                ctaHref={`/packages/${p.slug}/`}
+                ctaLabel={`See ${p.name}`}
               />
             </AnimateIn>
           );

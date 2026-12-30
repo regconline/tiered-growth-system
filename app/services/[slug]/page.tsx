@@ -13,6 +13,8 @@ import AnimateIn from "@/components/AnimateIn";
 import InquiryForm from "@/components/InquiryForm";
 import JsonLd from "@/components/JsonLd";
 import Showcase from "@/components/Showcase";
+import HowToStart from "@/components/HowToStart";
+import { HOW_TO_START } from "@/data/howToStart";
 import { ServiceIcon } from "@/components/ServiceIcon";
 import { WhatsAppIcon } from "@/components/icons";
 
@@ -84,8 +86,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         subtitle={service.tagline}
       >
         <div className="flex flex-col gap-3 sm:flex-row">
-          <a href="#enquire" className="btn-primary !px-7 !py-3.5">Get a quote <ArrowRight className="h-4 w-4" /></a>
-          <a href="#pricing" className="btn-ghost !px-7 !py-3.5">View packages &amp; pricing</a>
+          <a href="#enquire" className="btn-primary !px-7 !py-3.5">Book a strategy call <ArrowRight className="h-4 w-4" /></a>
+          <a href="#pricing" className="btn-ghost !px-7 !py-3.5">See the price</a>
         </div>
       </PageHero>
 
@@ -191,8 +193,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <section id="pricing" className="section-tint scroll-mt-24 py-16 md:py-24">
         <div className="container max-w-6xl px-4">
           <AnimateIn className="mx-auto mb-14 max-w-2xl text-center">
-            <span className="section-label">Packages &amp; pricing</span>
-            <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">Transparent pricing in rand</h2>
+            <span className="section-label">Price</span>
+            <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl">What it costs</h2>
             <p className="mt-4 text-muted-foreground">{service.tiers.length === 1 ? "One clear price for everything your practice needs. No hidden extras." : "Three clear options to match your stage and budget. Final quotes depend on scope — no hidden extras."}</p>
           </AnimateIn>
           <div className={`grid grid-cols-1 items-stretch gap-6 ${service.tiers.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-3"}`}>
@@ -212,22 +214,24 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
+      {HOW_TO_START[service.slug] && <HowToStart steps={HOW_TO_START[service.slug]} ctaHref="#enquire" />}
+
       {/* Enquiry */}
-      <section id="enquire" className="scroll-mt-24 py-16 md:py-24">
+      <section id="enquire" className="section-tint scroll-mt-24 py-16 md:py-24">
         <div className="container max-w-6xl px-4">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-14">
             <AnimateIn>
               <span className="section-label"><MessageSquareText className="h-3.5 w-3.5" /> {service.title} enquiry</span>
               <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground md:text-4xl text-balance">
-                Get a tailored {service.title.toLowerCase()} quote
+                Book a strategy call
               </h2>
               <p className="mt-4 text-lg text-muted-foreground">
-                Tell us a little about your practice and goals. We&apos;ll come back within one business day with recommendations and a clear quote.
+                Tell us a little about your practice and goals. We&apos;ll reply within one business day to set up your call.
               </p>
               <ul className="mt-8 space-y-4">
                 {[
                   { icon: Clock, t: "Reply within 1 business day" },
-                  { icon: ShieldCheck, t: "No obligation, no lock-in contracts" },
+                  { icon: ShieldCheck, t: "One fixed price, the same for every practice" },
                   { icon: CheckCircle2, t: "Advice specific to your speciality and area" },
                 ].map(({ icon: Icon, t }) => (
                   <li key={t} className="flex items-center gap-3 text-foreground">
@@ -255,7 +259,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
       {/* FAQ */}
       {x?.faqs && (
-        <section className="section-tint py-16 md:py-24">
+        <section className="py-16 md:py-24">
           <div className="container max-w-3xl px-4">
             <AnimateIn className="mb-10 text-center">
               <span className="section-label">FAQ</span>

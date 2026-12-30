@@ -5,7 +5,10 @@
  */
 export interface PracticePackage {
   tier: "basic" | "standard" | "premium";
+  slug: string;
   name: string;
+  tagline: string;
+  idealFor: string[];
   fee: number;
   includes: string[];
   result: string;
@@ -17,7 +20,14 @@ export const AD_SPEND_RECOMMENDED_MULTIPLE = 1.5;
 export const PRACTICE_PACKAGES: PracticePackage[] = [
   {
     tier: "basic",
+    slug: "practice-essentials",
     name: "Practice Essentials",
+    tagline: "Get found on Google and social media, every month.",
+    idealFor: [
+      "Practices that are hard to find on Google",
+      "Practices with few or old Google reviews",
+      "Practices posting on social media rarely or not at all",
+    ],
     fee: 5250,
     includes: [
       "Google Business Profile set up and managed, with weekly posts",
@@ -31,7 +41,14 @@ export const PRACTICE_PACKAGES: PracticePackage[] = [
   },
   {
     tier: "standard",
+    slug: "practice-growth",
     name: "Practice Growth",
+    tagline: "Turn people who find you into booked patients.",
+    idealFor: [
+      "Practices that are visible but want more bookings",
+      "Practices ready for short videos and Google Search ads",
+      "Practices that want their website hosted and kept up to date",
+    ],
     fee: 8250,
     includes: [
       "Everything in Practice Essentials",
@@ -46,7 +63,14 @@ export const PRACTICE_PACKAGES: PracticePackage[] = [
   },
   {
     tier: "premium",
+    slug: "practice-premium",
     name: "Practice Premium",
+    tagline: "A 12-month plan to become the practice people choose in your area.",
+    idealFor: [
+      "Established practices that want to lead their area",
+      "Practices that need a new or rebuilt website and a brand refresh",
+      "Practices that want a monthly strategy call with us",
+    ],
     fee: 12750,
     includes: [
       "Everything in Practice Growth",

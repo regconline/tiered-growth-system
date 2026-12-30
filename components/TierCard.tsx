@@ -11,6 +11,7 @@ interface Props {
   result?: string;
   /** anchor for the enquiry CTA (e.g. "#enquire") */
   ctaHref?: string;
+  ctaLabel?: string;
 }
 
 const config = {
@@ -19,7 +20,7 @@ const config = {
   premium: { label: "Premium", badge: "tier-premium-badge", border: "tier-premium-border", bg: "tier-premium-bg" },
 } as const;
 
-export default function TierCard({ tier, name, price, priceNote, includes, result, ctaHref }: Props) {
+export default function TierCard({ tier, name, price, priceNote, includes, result, ctaHref, ctaLabel }: Props) {
   const c = config[tier];
   const featured = tier === "standard";
   return (
@@ -52,7 +53,7 @@ export default function TierCard({ tier, name, price, priceNote, includes, resul
         )}
         {ctaHref && (
           <a href={ctaHref} data-package={name} className={`mt-6 w-full ${featured ? "btn-primary" : "btn-secondary"}`}>
-            Enquire about {name} <ArrowRight className="h-4 w-4" />
+            {ctaLabel ?? `Enquire about ${name}`} <ArrowRight className="h-4 w-4" />
           </a>
         )}
       </div>

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/data/site";
 import { serviceDetails } from "@/data/serviceDetails";
+import { PRACTICE_PACKAGES } from "@/data/packages";
 import { domains } from "@/data/domains";
 import { locations } from "@/data/locations";
 import { getAllPosts } from "@/lib/blog";
@@ -28,6 +29,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
+  const packageRoutes: MetadataRoute.Sitemap = PRACTICE_PACKAGES.map((p) => ({
+    url: `${SITE.url}/packages/${p.slug}/`,
+    lastModified: new Date("2026-12-30"),
+    changeFrequency: "monthly",
+    priority: 0.9,
+  }));
+
   const domainRoutes: MetadataRoute.Sitemap = domains.map((d) => ({
     url: `${SITE.url}/domains/${d.slug}/`,
     lastModified: now,
@@ -50,5 +58,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...domainRoutes, ...locationRoutes, ...blogRoutes];
+  return [...staticRoutes, ...serviceRoutes, ...packageRoutes, ...domainRoutes, ...locationRoutes, ...blogRoutes];
 }
